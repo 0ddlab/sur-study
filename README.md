@@ -4,6 +4,8 @@
 
 [Chadariya Jheeni Re Jheeni · Mukhtiyar Ali](https://0ddlab.github.io/sur-study/?s=chadariya) is a **practice draft**. Kabir’s verses are in performance order, with Roman and Devanagari text and short study glosses. [The Kabir Project recording](https://www.youtube.com/watch?v=7z9dM2E1Zl8) and its Hindi captions are the reference. Repeats and timing still need a listening pass.
 
+[Other → Gospel](https://0ddlab.github.io/sur-study/?folder=other/gospel) opens with [Kim Burrell · Holy Ghost (Live)](https://0ddlab.github.io/sur-study/?s=holy-ghost), a **practice draft**. [Loop the descent at 3:47](https://0ddlab.github.io/sur-study/?s=holy-ghost&t=227.12&end=228.99). The listening prompts follow the live performance. Under Harmonium, **Practice part** is a simplified low line for rehearsal, not a transcription of the band. D is the reference for the vamp. Pair the matching offline study to add its recording and draft words on this device.
+
 ## Listen
 
 **Play recording** uses a paired file, a local audio pack, or YouTube. The time link opens the relevant passage on YouTube. The round transport plays the selected sound. Sargam and octave-labelled Western notes run down the left of the graph.
