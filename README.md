@@ -22,6 +22,8 @@ Wear headphones and tap **Sing along**. Allow mic access, then play a phrase. Go
 
 **Lyrics** jumps to a line. Use the repeat button beside a line to practice it. Timed words are underlined where available. Approximate cues and listening passages are not verified transcriptions. Public timelines can include cues without text. **My lyrics** imports matching private text for offline use; the browser checks the exact pitch edition. Private text and mic data never travel with shared links.
 
+[Teri Soorat · first verse](https://0ddlab.github.io/sur-study/?s=teri-soorat&t=82.42&lyrics=1) follows the Aziz Mian recording, including repeated and shortened lines. This link, **Show lyrics**, **Jump to first verse**, **Lyrics**, or playing the recording can load the Roman text from [Hamza Shad / The Khusrau Circle](https://www.khusrau.com/main-sharaabi/). The browser requests the public reference without your audio, position or referrer and checks the edition before matching it to the recording. It can save the text for offline playback; remove it under **My lyrics**. Local lyrics take priority. If the reference changes or cannot load, use **My lyrics**. YouTube in a separate tab cannot control the clock.
+
 ## Contribute
 
 Use **Contribute** in the library to prepare data from a Sur Study or Riyaaz export. Read the JSON before sharing. [Suggest a study](https://github.com/0ddlab/sur-study/issues/new?template=study.md) with a public link to cleared study data only, or send the curator a file privately. Do not post full recordings, private information or copyrighted lyrics in issues. No submission publishes automatically. [Report errors or request removal](https://github.com/0ddlab/sur-study/issues/new).
