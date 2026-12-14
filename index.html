@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-y6S7GShogngd5WF7bvwv9VcsNpMIvSF3P4nWT0OfBUw=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-RZBad2PCjzK729HqttAfODWe3Ru6f40Nlhufbyltv4E=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
 <meta name="description" content="Follow a melody in sargam, hear every bend and loop a phrase at your own speed. A community library of interactive singing studies.">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="Sur Study · Practice library"><meta property="og:description" content="A collection of interactive pitch studies for voice and harmonium."><meta property="og:image" content="https://0ddlab.github.io/sur-study/assets/share.jpg">
 <link rel="icon" href="assets/touch.png"><link rel="apple-touch-icon" href="assets/touch.png"><link rel="manifest" href="manifest.webmanifest"><style>@font-face{font-family:DM;src:url(assets/dm.woff2);font-weight:400 750;font-display:swap}@font-face{font-family:Fraunces;src:url(assets/fraunces.woff2);font-weight:400 650;font-display:swap}
@@ -14,12 +14,19 @@ dialog{color:inherit;border:none;border-radius:20px;background:var(--paper);widt
 
 .myrack{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:5px 0;border-bottom:1px solid var(--line)}.myrack span{font-size:13px;color:var(--muted)}#myAudio,#manageAudio{color:var(--rust);padding:0;white-space:nowrap}#manageAudio{font-size:13px;min-height:36px}.recordbar{margin:0 0 13px;display:flex;align-items:center;justify-content:space-between;gap:6px}.recordplay{border-radius:30px;background:var(--rust);color:white;padding:0 18px;min-height:46px}.recordplay:hover{color:white;background:#83361f}.recordplay[aria-pressed=true]{background:#184743}.recordplay svg{width:16px;height:16px}.recordbar a{padding:0 6px;min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:4px;color:var(--rust);font-variant-numeric:tabular-nums}.recordbar a:hover{color:var(--ink)}#video{background:#091c1a;overflow:hidden;border-radius:15px;margin-bottom:12px}#video iframe{margin:auto;max-width:100%;height:clamp(202px,30vh,350px);aspect-ratio:auto}#videoMsg{font-size:13px;color:var(--rust);padding:0 0 9px}#packMsg{font-size:14px;font-weight:600;color:var(--ink);overflow-wrap:anywhere}#packMsg[data-state=error],#confirmErase{color:var(--rust)}.recordplay:disabled{opacity:.6}#paired:empty{display:none}#source{max-width:100%}#watch{white-space:nowrap}#close:disabled{opacity:.5}#audioPick{font-size:14px}#manageAudio svg{width:16px;height:16px}
 @media(max-width:760px){.myrack{gap:8px;padding:1px 0;flex-wrap:nowrap}.myrack span{font-size:12px}.recordbar{margin:0 0 10px}.recordplay{font-size:14px;padding:0 14px;gap:6px;min-height:44px}.recordbar a{padding:0 3px;font-size:13px}.identity{margin-bottom:10px}#video iframe{height:clamp(202px,24svh,245px)}#video{margin-bottom:8px}.audio{margin-bottom:8px}#how{margin:6px 0 0}#manageAudio{min-height:38px}}
-@media(max-width:370px){.recordplay{font-size:13px;padding:0 11px;gap:4px}.recordplay svg{width:14px}.recordbar a{font-size:12px;padding:0}.myrack span{font-size:11px}}</style></head>
+@media(max-width:370px){.recordplay{font-size:13px;padding:0 11px;gap:4px}.recordplay svg{width:14px}.recordbar a{font-size:12px;padding:0}.myrack span{font-size:11px}}
+.singRow,#micBar,#micPanel{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:13px}.singRow{justify-content:space-between;padding-bottom:7px;border-bottom:1px solid #ffffff28;margin-bottom:7px}.panel #sing{background:#e3f4eb;color:#143937;border-radius:24px;padding:0 16px}.panel #sing[aria-pressed=true]{background:#ffb8dc;color:#392235}.panel #sing:hover{box-shadow:0 0 0 2px #ffb8dc}.panel #micOptions{padding:0;font-size:13px}#micMsg,#micPanel{font-size:13px;padding:4px 0 9px;color:#ffe5b5}#micBar{gap:6px;color:#ffb8dc;min-height:30px}#myDiff{margin-left:auto}#micBar meter{width:32px}#tuning{font-size:12px;color:#c5ddd6}#micPanel{color:#e0eee8;gap:4px 12px}#micPanel label{display:flex;align-items:center;gap:8px}#micPanel select,#micPanel button{border-radius:10px;padding-inline:9px;border:1px solid #72958f;font-size:13px}#micPanel small{font-size:12px;line-height:1.5}#micPanel button{min-height:38px}#myPitch,#myDiff{white-space:nowrap}
+@media(max-width:480px){.singRow{gap:6px}.panel #sing{font-size:13px;padding:0 11px;gap:5px}#micBar{font-size:12px}#micBar meter{width:22px}#micPanel select{max-width:185px}#tuning{font-size:11px}.panel #micOptions{font-size:12px}}
+@media(max-width:365px){#micBar meter{display:none}.panel #sing{padding:0 9px}#micBar{font-size:11.5px}}
+#myLyrics,#importText,#textSources a{color:var(--rust);padding:0;white-space:nowrap}#myLyrics{border-left:1px solid var(--line);padding-left:13px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:14px}.tabs button[aria-pressed=true]{font-weight:700}.lyricActions{display:flex;align-items:center;gap:10px}#findLine{padding:8px 12px;min-height:42px;flex:1;font-size:14px;border:1px solid var(--line);border-radius:20px}#lyricStatus,#textSources{color:var(--muted);font-size:13px;line-height:1.5;margin:9px 0}#textSources a{display:block;text-decoration:underline;white-space:normal}.lyricRow{display:flex;align-items:stretch;border-bottom:1px solid var(--line)}#items .lyricRow button{border-bottom:none}#items .fromLine{padding:10px 4px;flex:1;overflow-wrap:anywhere;gap:8px}#items .fromLine strong{font-weight:550}#items .repeatLine{justify-content:center;align-items:center;width:44px;min-width:44px;padding:0;color:var(--rust);font-size:24px}.lyricRow.current{background:#ede9dd}.lyricRow.current .fromLine{box-shadow:inset 3px 0 var(--rust)}#items .fromLine>span{min-width:44px;text-align:center}#cueHint{font-size:11px;letter-spacing:.03em;color:#f4cf95}#nextLine{color:#c1dbd6;margin-top:3px;font-size:13px}#nextLine:empty,#gloss:empty{display:none}#phrase .sung{color:#ffdb93;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}#phrase{line-height:1.45}#lyricMsg[data-state=error]{color:var(--rust)}#items.lyricList{max-height:min(68vh,680px);overscroll-behavior:contain;scroll-padding:40px}#practice{min-width:0}#items .lyricRow small{overflow-wrap:anywhere}#items .lyricRow small[dir=rtl]{text-align:right}#lyricTools{border-bottom:1px solid var(--line)}
+@media(max-width:760px){.myrack{gap:10px}.myrack #myLyrics{padding-left:9px}.myrack #myAudio,.myrack #myLyrics{font-size:13px}.myrack span{font-size:11px}.tabs button{font-size:14px}#nextLine{font-size:12px}#items.lyricList{max-height:58svh;overscroll-behavior:auto}#lyricStatus{font-size:12px}#findLine{font-size:16px}#caption{min-height:83px}}
+@media(max-width:365px){.myrack #myAudio svg{display:none}.myrack #available{font-size:10px}.tabs button{font-size:13px}}
+</style></head>
 <body><header><div class="bar wrap"><a class="brand" href="./" aria-label="Sur Study home"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><g id="petals"></g><circle cx="22" cy="22" r="4" fill="currentColor"/></svg>Sur Study</a><div class="hrow"><button id="contribute" class="light"><i data-i="add"></i>Contribute</button><button id="share" class="light share" aria-label="Share library"><i data-i="share"></i><span>Share</span></button></div></div></header>
 <main id="home" class="wrap"><noscript>Open this link in a browser with JavaScript enabled to play the studies.</noscript>
 <section class="hero" id="hero"><div class="hero-art"></div><div class="inner"><div class="tag"><i data-i="spark"></i> Featured study</div><h1>Haq Ali Ali Haq</h1><p>Ustad Nusrat Fateh Ali Khan</p><div class="sub">Harrow, 1985 <b>·</b> Study by Karan</div><div class="hrow"><a class="cta" href="?s=haq-ali-ali">Open study <i data-i="right"></i></a><button id="hsave" class="save" aria-label="Save featured study"></button></div></div><div class="edition">01 &nbsp; / &nbsp; HARROW</div></section>
 <section aria-label="Study catalogue"><div class="top"><h2>Library <small id="total"></small></h2><div class="tools"><label class="search"><i data-i="find"></i><input id="query" type="search" aria-label="Search library" placeholder="Search title, artist or contributor"></label><button class="light" aria-pressed="false" id="saved"><i data-i="save"></i>Saved</button></div></div>
-<div class="myrack"><button id="myAudio"><i data-i="folder"></i>My audio</button><span id="available">Add recordings for offline listening</span></div>
+<div class="myrack"><button id="myAudio"><i data-i="folder"></i>My audio</button><button id="myLyrics">My lyrics</button><span id="available">Add recordings for offline listening</span></div>
 <div id="resume" hidden></div><div id="status" class="sr" role="status"></div><div id="list"></div></section>
 </main>
 <main class="wrap" id="player" hidden><a class="back" href="./"><i data-i="back"></i> Library</a>
@@ -27,20 +34,23 @@ dialog{color:inherit;border:none;border-radius:20px;background:var(--paper);widt
 <div id="lesson" hidden><div class="identity"><img id="cover" alt=""><div><h1 id="title"></h1><p id="artist"></p><p id="detail"></p></div><button id="psave" class="save"></button></div>
 <div class="desk"><section aria-label="Practice player" class="stage"><div class="recordbar" id="recordbar" hidden><button id="listen" class="recordplay"><i data-i="play"></i><span id="listenLabel">Play recording</span></button><a id="watch" hidden rel="noopener noreferrer" target="_blank">YouTube ↗</a></div>
 <div id="video" hidden><div id="yt"></div></div><div id="videoMsg" role="status" hidden></div><div class="panel">
+<div class="singRow"><button id="sing" aria-pressed="false" title="Use headphones. Voice pitch stays in this tab."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg><span id="micLabel">Sing along</span></button><span id="tuning"></span><button hidden id="micOptions" aria-controls="micPanel" aria-expanded="false">Settings</button></div>
+<div id="micMsg" hidden role="status"></div><div id="micPanel" hidden><label>Compare <select id="register"><option value="0">As sung</option><option value="12">I sing an octave lower</option><option value="-12">I sing an octave higher</option></select></label><label>Input delay <select id="micDelay"><option value="0">0 ms</option><option value="40" selected>40 ms</option><option value="80">80 ms</option><option value="120">120 ms</option><option value="180">180 ms</option><option value="250">250 ms</option><option value="350">350 ms</option></select></label><label>Room <select id="micGate"><option value="0.001">Quiet</option><option value="0.0025" selected>Normal</option><option value="0.012">Loud</option></select></label><button id="clearMic">Clear trace</button><small>Use headphones. Pink is your voice; gold is the melody. Register moves the pink line, not the sound. Raise delay if your trace appears late. No mic audio is saved or sent.</small></div>
+<div id="micBar" hidden><span>You</span><meter min="0" max="1" value="0" id="level" aria-label="Microphone level"></meter><span id="myPitch"></span><strong id="myDiff"></strong></div>
 <div class="readout"><div><strong id="swara">–</strong><span id="note"></span></div><div class="hrow"><label>Sa <select id="sa" aria-label="Sa reference"></select></label><label><select id="zoom" aria-label="Chart window"><option value="4">4 sec</option><option value="8" selected>8 sec</option><option value="14">14 sec</option></select></label></div></div>
-<canvas id="graph" aria-label="Pitch in sargam and Western notes with octaves. Gold is the main pitch, mint marks a second pitch where detected. Tap to seek."></canvas>
-<div id="caption"><div id="phrase"></div><div id="gloss"></div></div>
+<canvas id="graph" aria-label="Pitch in sargam and Western notes with octaves. Gold is the main pitch, mint marks a second pitch where detected. Pink is your microphone. Tap to seek."></canvas>
+<div id="caption"><div id="cueHint"></div><div id="phrase"></div><div id="gloss"></div><div id="nextLine"></div></div>
 <div class="time"><span id="now"></span><input type="range" id="scrub" min="0" step=".01" aria-label="Position in study"><span id="len"></span></div>
 <div class="transport"><label class="speed"><select id="rate" aria-label="Playback speed"><option value=".5">0.5×</option><option value=".65">0.65×</option><option value=".75">0.75×</option><option value=".85">0.85×</option><option value="1" selected>1×</option></select></label><div class="hrow"><button id="minus" aria-label="Back 3 seconds"><i data-i="rew"></i></button><button id="play" aria-label="Play"></button><button id="plus" aria-label="Forward 3 seconds"><i data-i="fwd"></i></button></div><button id="loop" aria-label="Set loop start" title="Set A, then B to loop" aria-pressed="false">A–B</button></div>
 <div id="loopbar" hidden></div></div>
 <div class="audio"><div class="hrow"><label class="switch"><i data-i="sound"></i><select id="source" aria-label="Sound source"></select></label><button class="light" id="local"><i data-i="folder"></i>Pair file</button><input type="file" accept="audio/*,.html,.htm" id="pick" hidden></div>
 <p id="how"></p><div id="paired" role="status"></div><button id="manageAudio"><i data-i="folder"></i>My audio</button></div>
-<details id="about"><summary>How to use this study</summary><p>Play recording uses your imported copy first, otherwise the matching YouTube performance. The round play button follows the selected sound. Pitch guide is synthesized. Gold follows the main pitch; mint shows a possible second pitch. Gaps mean no clear reading. Sa is a movable reference, not a raag label. The left columns pair sargam with Western notes and octaves. Changing Sa only relabels the sargam.</p><p>Choose a phrase to repeat it. Or tap A–B at the start, B at the end and the lit loop button to clear. Tap the pitch chart to seek. The share button can link to your current spot or loop.</p><p>Pair the matching audio or full exported HTML to listen privately on this device. A paired file stays in this tab. A matching study can also restore its captions and alternate tracks. Reloading clears a paired file. To keep a private recording pack across visits, open My audio. Stored audio is local to your browser, never included in a shared link.</p><p id="credits"></p></details>
+<details id="about"><summary>How to use this study</summary><p>Play recording uses your imported copy first, otherwise the matching YouTube performance. The round play button follows the selected sound. Pitch guide is synthesized. Gold follows the main pitch; mint shows a possible second pitch. Gaps mean no clear reading. Sa is a movable reference, not a raag label. The left columns pair sargam with Western notes and octaves. Changing Sa only relabels the sargam.</p><p>Use headphones, tap Sing along and allow mic access. Play the guide or a recording and match the gold line. Pink shows your voice; the gap in cents follows the moving melody. Positive means sharp. No target is scored in a rest. Pause to review. Settings lets you sing an octave above or below, compensate for input delay or clear your trace. Tap Mic off or leave the tab to release your input. Your voice is analyzed on this device only; no mic recording is made.</p><p>Choose a phrase to repeat it. Or tap A–B at the start, B at the end and the lit loop button to clear. Tap the pitch chart to seek. The share button can link to your current spot or loop.</p><p>Lyrics shows the cue times. Tap a line to play from it or use its loop button to repeat it. An underline follows measured words where available. “Approx.” means the timing or words need review. Some text is available only with a matching local study or a lyrics file. No imported text is included in a share link.</p><p>Source shows the estimated recording offset from A440. Tuned guide applies the opposite correction. It does not retune the linked video or the recording.</p><p>Pair the matching audio or full exported HTML to listen privately on this device. A paired file stays in this tab. A matching study can also restore its captions and alternate tracks. Reloading clears a paired file. To keep a private recording pack across visits, open My audio. Stored audio is local to your browser, never included in a shared link.</p><p id="credits"></p></details>
 </section>
-<section id="practice" aria-label="Practice phrases"><div class="tabs"><button id="exercises" aria-pressed="true">Phrases</button><button id="index" aria-pressed="false">Sections</button></div><div id="items"></div></section></div></div></main>
+<section id="practice" aria-label="Practice phrases"><div class="tabs"><button id="exercises" aria-pressed="true">Phrases</button><button id="lyrics" aria-pressed="false">Lyrics</button><button id="index" aria-pressed="false">Sections</button></div><div id="lyricTools" hidden><p id="lyricStatus"></p><div class="lyricActions"><input type="search" id="findLine" aria-label="Find a lyric" placeholder="Find a line"><button id="importText">My lyrics</button></div><div id="textSources"></div></div><div id="items"></div></section></div></div></main>
 <footer class="wrap"><span>Sur Study &nbsp; / &nbsp; Practice library</span><button id="info">About &amp; offline use</button></footer>
 <dialog id="modal"><div class="modalhead"><h2 id="heading"></h2><button aria-label="Close" id="close"><i data-i="close"></i></button></div><div id="dialogbody"></div></dialog><div id="notice" role="status"></div>
-<script>const catalog=[{"id":"haq-ali-ali","title":"Haq Ali Ali Haq","artist":"Ustad Nusrat Fateh Ali Khan","by":"Karan","detail":"Harrow Leisure Centre · 1985","kind":"Song","cover":"rose","duration":139.28,"offset":97.4,"sa":3,"count":6,"rev":"fc16f623fb36"},{"id":"shikwa","title":"Shikwa","artist":"Ustad Fateh Ali Khan","by":"","detail":"Koi Ye Maane Koi Woh Maane","kind":"Song","cover":"arch","duration":1188.756,"offset":0,"sa":10,"count":17,"rev":"f4dfaf3e2f64"},{"id":"teri-soorat","title":"Teri Soorat Nigahon Mein","artist":"Aziz Mian","by":"","detail":"Main Sharaabi · Complete performance","kind":"Song","cover":"wave","duration":1855.3904761904762,"offset":0,"sa":11,"count":16,"rev":"ecbd09d2abf1"},{"id":"sun-charkhe","title":"Sun Charkhe Di Mithi Mithi","artist":"","by":"","detail":"Punjabi · Refrain & vocal turns","kind":"Song","cover":"wheel","duration":486.94566893424036,"offset":0.0,"sa":3,"count":8,"rev":"f60aa1885398"},{"id":"phiroon","title":"Phiroon Dhoondta Maikadah","artist":"Ustad Nusrat Fateh Ali Khan","by":"","detail":"Tauba Tauba · 4:55–8:10","kind":"Song","cover":"star","duration":195,"offset":295,"sa":10,"count":7,"rev":"cb7cf8a71732"},{"id":"das-main","title":"Das Main Ki Pyar Wichon","artist":"Surinder Kaur","by":"","detail":"Modern 01 · Punjabi","kind":"Song","cover":"bloom","duration":200.6900625,"offset":0.0,"sa":10,"count":5,"rev":"77eabf06cd4a"},{"id":"return-to-sa","title":"Return to Sa","artist":"","by":"","detail":"Sargam · Four steps up and back","kind":"Warm-up","cover":"sun","duration":9.0,"offset":0.0,"sa":0,"count":2,"rev":"80ae305527e9"}];
+<script>const catalog=[{"id":"haq-ali-ali","title":"Haq Ali Ali Haq","artist":"Ustad Nusrat Fateh Ali Khan","by":"Karan","detail":"Harrow Leisure Centre · 1985","kind":"Song","cover":"rose","duration":139.28,"offset":97.4,"sa":3,"clock":"d644962cb06451c0f789ef17cd1c3f38f6b578081baca7d7b558f62bdae26b8f","count":6,"rev":"76071953f4e8"},{"id":"shikwa","title":"Shikwa","artist":"Ustad Fateh Ali Khan","by":"","detail":"Koi Ye Maane Koi Woh Maane","kind":"Song","cover":"arch","duration":1188.756,"offset":0,"sa":10,"clock":"b6c2e60a432780ed2c4b79d097efb168c9c891ebe715a6f93d25a6a634b6fae5","count":17,"rev":"544c37b1114c"},{"id":"teri-soorat","title":"Teri Soorat Nigahon Mein","artist":"Aziz Mian","by":"","detail":"Main Sharaabi · Complete performance","kind":"Song","cover":"wave","duration":1855.3904761904762,"offset":0,"sa":11,"clock":"b1679fc390e1c3266c14378912f0cfdb48a2474164fa82a8dbdad27156fa73c8","count":16,"rev":"f07fd8a5e9bc"},{"id":"sun-charkhe","title":"Sun Charkhe Di Mithi Mithi","artist":"","by":"","detail":"Punjabi · Refrain & vocal turns","kind":"Song","cover":"wheel","duration":486.94566893424036,"offset":0.0,"sa":3,"clock":"8a08df13639481366d60e170feaeb299cbcbf815cd34ee956cc6f692b9cbd282","count":8,"rev":"94a80104c8f1"},{"id":"phiroon","title":"Phiroon Dhoondta Maikadah","artist":"Ustad Nusrat Fateh Ali Khan","by":"","detail":"Tauba Tauba · 4:55–8:10","kind":"Song","cover":"star","duration":195,"offset":295,"sa":10,"clock":"feea493fc1eeaa9bb7f3a50862b43587ef1dec396815989dca5cb78830b3bfa1","count":7,"rev":"21cc4fa1d6f7"},{"id":"das-main","title":"Das Main Ki Pyar Wichon","artist":"Surinder Kaur","by":"","detail":"Modern 01 · Punjabi","kind":"Song","cover":"bloom","duration":200.6900625,"offset":0.0,"sa":10,"clock":"a8b2ccd4adb7e37c0acc599231879ed1a62d3cbf0f06ca9bc5009c8ba07633ce","count":5,"rev":"f949cf573ba3"},{"id":"return-to-sa","title":"Return to Sa","artist":"","by":"","detail":"Sargam · Four steps up and back","kind":"Warm-up","cover":"sun","duration":9.0,"offset":0.0,"sa":0,"clock":"b7f620d9fcd9b94c83af37b24c7bb15f9087df11c10ddb213cf170d5057613cb","count":2,"rev":"dd5cc63e7c66"}];
 "use strict";
 const $=id=>document.getElementById(id), txt=(id,x)=>{if($(id).textContent!==String(x))$(id).textContent=x}, show=(id,ok)=>$(id).hidden=!ok,press=(el,v)=>el.setAttribute('aria-pressed',String(v));
 const clamp=(x,l,h)=>Math.min(h,Math.max(l,x)),clock=s=>`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}`,noteNames='C D♭ D E♭ E F G♭ G A♭ A B♭ B'.split(' '),syllables='Sa re Re ga Ga Ma Ma⁺ Pa dha Dha ni Ni'.split(' ');
@@ -70,8 +80,8 @@ $('share').onclick=()=>{const at=loop?loop[0]:t;modal(D?'Share study':'Share lib
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('address').textContent);txt('copy','Copied')}catch{getSelection().selectAllChildren($('address'));txt('copy','Select & copy above')}};
  if($('send'))$('send').onclick=()=>navigator.share({title:D?.title||'Sur Study',url:$('address').textContent}).catch(()=>{});
 };
-$('info').onclick=()=>modal('About Sur Study',`<p>Learn a sung phrase by following its pitch in sargam. Open a study, play the guide and tap a phrase to loop it. For a first exercise, try <a href="?s=return-to-sa">Return to Sa</a>.</p><p>The guide is made from pitch measurements in your browser. No recordings are hosted here. Tap Play recording for the linked performance on YouTube. My audio imports a private recording pack for offline listening. You can also pair a study or sound file for just this visit.</p><p>For offline practice, open a study online first. Its guide is cached when browser storage allows. Videos need internet. Saved bookmarks and progress stay in this browser.</p><p>On iPhone, open in Safari, tap Share, then Add to Home Screen. On Android, use the browser’s Install or Add to Home screen menu.</p><a href="https://github.com/0ddlab/sur-study/issues/new" rel="noopener" target="_blank">Report a correction or request removal ↗</a>`);
-$('contribute').onclick=()=>{modal('Contribute a study',`<p>Send a Sur Study or Riyaaz export to the person who shared this library, or prepare a smaller file below. Every addition is reviewed before it appears.</p><p><strong>1 · Make a study-only copy</strong></p><p>Choose your exported HTML. This extracts pitch, title, artist and practice phrases on this device. Audio, artwork, scripts and full captions are excluded.</p><button id="choose" class="light">Choose study</button><input hidden type="file" id="submitFile" accept=".html,.htm"><p id="prep" role="status"></p><a id="download" hidden>Download study data</a><p><strong>2 · Send for review</strong></p><p>Send the file privately to the curator, or share a public link to the data via GitHub. Include your preferred credit and permission to publish. Never post private details or recordings.</p><a href="https://github.com/0ddlab/sur-study/issues/new?template=study.md" target="_blank" rel="noopener noreferrer">Suggest a study on GitHub ↗</a>`);
+$('info').onclick=()=>modal('About Sur Study',`<p>Learn a sung phrase by following its pitch in sargam. Open a study, play the guide and tap a phrase to loop it. For a first exercise, try <a href="?s=return-to-sa">Return to Sa</a>.</p><p>Sing along draws your live pitch in pink next to the gold melody. Use headphones. Mic access is optional, the signal stays in your tab, and leaving the tab turns it off. Lyrics lets you play or loop individual lines. My lyrics imports private text on this device only.</p><p>The guide is made from pitch measurements in your browser. No recordings are hosted here. Tap Play recording for the linked performance on YouTube. My audio imports a private recording pack for offline listening. You can also pair a study or sound file for just this visit.</p><p>For offline practice, open a study online first. Its guide is cached when browser storage allows. Videos need internet. Saved bookmarks and progress stay in this browser.</p><p>On iPhone, open in Safari, tap Share, then Add to Home Screen. On Android, use the browser’s Install or Add to Home screen menu.</p><a href="https://github.com/0ddlab/sur-study/issues/new" rel="noopener" target="_blank">Report a correction or request removal ↗</a>`);
+$('contribute').onclick=()=>{modal('Contribute a study',`<p>Send a Sur Study or Riyaaz export to the person who shared this library, or prepare a smaller file below. Every addition is reviewed before it appears.</p><p><strong>1 · Make a study-only copy</strong></p><p>Choose your exported HTML. This extracts pitch, title, artist and practice phrases on this device. Audio, artwork, scripts and full captions are excluded.</p><button id="choose" class="light">Choose study</button><input hidden type="file" id="submitFile" accept=".html,.htm"><p id="prep" role="status"></p><a id="download" hidden>Download study data</a><p><strong>2 · Send for review</strong></p><p>Send the file privately to the curator, or share a public link to the data via GitHub. Include your credit, the exact performance link and start time, Sa, measured detune and timed lyrics with any uncertain passages marked. Send text privately and say which portions are cleared for publication. Never post private details or recordings.</p><a href="https://github.com/0ddlab/sur-study/issues/new?template=study.md" target="_blank" rel="noopener noreferrer">Suggest a study on GitHub ↗</a>`);
  $('choose').onclick=()=>$('submitFile').click();$('submitFile').onchange=prepare};
 window.addEventListener('pageshow',e=>{if(e.persisted&&!slug){fav.clear();get('saved',[]).forEach(x=>fav.add(x));library()}});
 
@@ -106,17 +116,17 @@ function current(){if(!active)return t;if(silent&&guide())return startAt+(perfor
 function controls(){recordButton();const b=$('play');b.innerHTML=icon(active?'pause':'play');b.setAttribute('aria-label',active?'Pause':'Play');press($('loop'),!!loop||mark!==null);txt('loop',loop?'Loop ×':mark!==null?'B':'A–B');$('loop').setAttribute('aria-label',loop?'Clear loop':mark!==null?'Set loop end':'Set loop start');show('loopbar',!!loop||mark!==null);txt('loopbar',loop?`${clock(loop[0])} – ${clock(loop[1])}  ·  ${loop[2]||'Custom loop'}`:mark!==null?'Start at '+clock(mark)+' · tap B to set the end':'')}
 function progress(){if(D)set('last',{id:D.id,t})}
 function stop(keepVideo=false){seq++;if(active)t=clamp(current(),0,D.duration);active=false;clearInterval(heartbeat);killVoices();audio.pause();if(ytReady&&mode==='video'&&!keepVideo)yt.pauseVideo();controls();progress();paint()}
-function tick(){if(!active)return;const x=current();if(x>=(loop?loop[1]:D.duration)-.001){if(loop){if(mode==='video'){if(performance.now()>videoSeekUntil){yt.seekTo(toVideo(loop[0]),true);videoSeekUntil=performance.now()+550}t=loop[0]}else seek(loop[0])}else{stop();t=D.duration;paint()}return}t=clamp(x,0,D.duration);schedule()}
-function running(){active=true;clearInterval(heartbeat);heartbeat=setInterval(tick,20);controls()}
+function tick(){if(!active)return;const x=current();if(x>=(loop?loop[1]:D.duration)-.001){if(loop){if(mode==='video'){if(performance.now()>videoSeekUntil){yt.seekTo(toVideo(loop[0]),true);videoSeekUntil=performance.now()+550}t=loop[0];wipeVoice()}else seek(loop[0])}else{stop();t=D.duration;paint()}return}t=clamp(x,0,D.duration);schedule()}
+function running(){mic.from=t;active=true;clearInterval(heartbeat);heartbeat=setInterval(tick,20);controls()}
 async function play(){if(active)return;if(t>=D.duration-.01)t=0;if(loop&&(t<loop[0]||t>=loop[1]))t=loop[0];const key=++seq;
  try{if(silent&&guide()){silentStart();return}if(mode==='video'){if(!ytReady){notice('Wait for the video or use the pitch guide.');return}playVideoHere();return}
  if(fileMode()||fallback&&guide()){if(guide())renderPCM();audio.currentTime=t+fileOffset;audio.playbackRate=speed;await audio.play();if(key!==seq)return}
  else{ctx??=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state!=='running')await ctx.resume();if(key!==seq)return;makeVoices()}running()
  }catch(e){if(key===seq&&fallback&&guide()&&e.name==='NotSupportedError'){silentStart();return}console.warn('Playback unavailable',e.name);if(key===seq){stop();notice('Cannot play this source. Try the pitch guide.')}}}
-function seek(x,go=active){if(active)stop();else seq++;t=clamp(x,0,D.duration);if(loop&&(t<loop[0]||t>=loop[1])){loop=null;items()}if(mode==='video'&&ytReady&&!go)yt.seekTo(toVideo(t),true);controls();paint();if(go)play()}
+function seek(x,go=active){if(active)stop();else seq++;t=clamp(x,0,D.duration);wipeVoice();if(loop&&(t<loop[0]||t>=loop[1])){loop=null;items()}if(mode==='video'&&ytReady&&!go)yt.seekTo(toVideo(t),true);controls();paint();if(go)play()}
 function toggle(){active?stop():play()}
 $('play').onclick=toggle;$('minus').onclick=()=>seek(t-3);$('plus').onclick=()=>seek(t+3);$('scrub').oninput=e=>seek(+e.target.value);
-$('sa').onchange=e=>{sa=+e.target.value;paint()};$('zoom').onchange=()=>paint();$('rate').onchange=e=>{const go=active;stop();speed=+e.target.value;if(mode==='video'&&ytReady)yt.setPlaybackRate(speed);if(go)play()};
+$('sa').onchange=e=>{sa=+e.target.value;lastLine=null;if(onLyrics)lyricIndex();paint()};$('zoom').onchange=()=>paint();$('rate').onchange=e=>{const go=active;stop();speed=+e.target.value;if(mode==='video'&&ytReady)yt.setPlaybackRate(speed);if(go)play()};
 $('loop').onclick=()=>{if(loop)loop=null;else if(mark===null)mark=t;else{if(t-mark>=.15)loop=[mark,t,'Custom loop'];else notice('Choose an end after the start.');mark=null;if(loop)seek(loop[0],true)}items();controls()};
 $('graph').onclick=e=>{const r=$('graph').getBoundingClientRect();if(e.clientX<r.left+axisWidth)return;seek(t+((e.clientX-r.left-axisWidth)/(r.width-axisWidth)-.35)*+$('zoom').value)};
 window.addEventListener('keydown',e=>{if(!D||dlg.open||/SELECT|BUTTON|INPUT|A|SUMMARY/.test(e.target.tagName))return;if(e.code==='Space'){e.preventDefault();toggle()}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(t+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?.1:1))}});
@@ -134,7 +144,7 @@ function mainRecording(){return localFile? (tracks['o:0']!=null?'o:0':'file'):st
 function recordButton(){if(!D)return;const dest=mainRecording(),on=active&&(mode==='video'||fileMode());show('recordbar',!!dest);if(!dest)return;const b=$('listen');press(b,on);b.querySelector('svg').outerHTML=icon(on?'pause':'play');const viaLink=externalOnly&&dest==='video'&&mode!=='video';txt('listenLabel',on?'Pause recording':viaLink?'Open YouTube':'Play recording');b.title=dest==='video'?'Listen with YouTube':'Listen from this device';b.disabled=$('play').disabled&&fileMode()}
 function soundHint(){txt('how',mode==='video'?'YouTube · the graph follows the video. Use the video controls for speed.':mode==='device'?'Local recording selected. Switch to Pitch guide to hear the measured melody.':fileMode()?'Paired on this device for this visit.':D.video?'The round button plays the pitch guide. '+(mainRecording()!=='video'?'Play recording uses your local file.':externalOnly?'Use the YouTube link to hear the performance.':'Play recording uses YouTube.'):'This warm-up plays a synthesized melody.');recordButton()}
 function selectSound(k,start=false){$('source').value=k;return newSource(start)}
-async function newSource(start=false){stop();sourceSeq++;$('play').disabled=false;txt('paired','');mode=$('source').value;videoPending=false;clearTimeout(videoTimer);show('video',mode==='video');show('videoMsg',false);$('rate').disabled=mode==='video';items();paint();controls();soundHint();
+async function newSource(start=false){stop();sourceSeq++;$('play').disabled=false;txt('paired','');mode=$('source').value;wipeVoice();videoPending=false;clearTimeout(videoTimer);show('video',mode==='video');show('videoMsg',false);$('rate').disabled=mode==='video';items();paint();controls();soundHint();
  if(mode==='video'){speed=1;$('rate').value='1';openVideo(start);return}
  if(fileMode()){const key=mode;await loadTrack(key);recordButton();if($('source').value!==key||mode!==key||$('play').disabled)return}
  if(start===true)play()
@@ -150,7 +160,7 @@ function openVideo(start){videoPending=start;videoNote('Loading YouTube…');if(
 
 // Treat all local HTML as bytes + inert JSON. Never attach, navigate to or evaluate it.
 async function readStudy(f){if(!f||f.size>400000000)throw Error('Choose a study HTML under 400 MB.');let s=await f.slice(0,64000).text();
- if(s.includes('<title>Phiroon • a vocal study</title>')){s=await f.text();let d=JSON.parse(s.slice(s.indexOf('const D={')+8,s.indexOf(',assets=[')));const a=JSON.parse(s.slice(s.indexOf(',sources=[')+9,s.indexOf(', $=id=>')));return {...d,title:'Phiroon Dhoondta Maikadah',artist:'Ustad Nusrat Fateh Ali Khan',sa:10,duration:195,offset:295,audio:{'Recording':a[0],'Vocal estimate':a[1],'Pitch guide':a[2]},cues:d.cues.map(c=>({start:c[0],end:c[1],text:c[3].join(' '),meaning:c[4]}))}}
+ if(s.includes('<title>Phiroon • a vocal study</title>')){s=await f.text();let d=JSON.parse(s.slice(s.indexOf('const D={')+8,s.indexOf(',assets=[')));const a=JSON.parse(s.slice(s.indexOf(',sources=[')+9,s.indexOf(', $=id=>')));return {...d,title:'Phiroon Dhoondta Maikadah',artist:'Ustad Nusrat Fateh Ali Khan',sa:10,duration:195,offset:295,audio:{'Recording':a[0],'Vocal estimate':a[1],'Pitch guide':a[2]},cues:d.cues.map(c=>({start:c[0],end:c[1],text:c[3].join(' '),meaning:c[4],draft:true,words:c[3].map((text,i)=>({at:c[5][i],text}))}))}}
  s=s.includes('data-clip="0"')?await f.slice(-6500000).text():await f.text();const m=/<script\b(?=[^>]{0,150}\bid=["']data["'])(?=[^>]{0,150}type=["']application\/json["'])[^>]*>/i.exec(s);if(!m)throw Error('No supported Sur Study or Riyaaz data found.');let i=m.index+m[0].length;return JSON.parse(s.slice(i,s.indexOf('<\/script>',i)))}
 async function unpack(f,v){const bytes=[];function add(str){for(let j=0;j<str.length;j+=262144){const bin=atob(str.slice(j,j+262144)),buf=new Uint8Array(bin.length);for(let k=0;k<bin.length;k++)buf[k]=bin.charCodeAt(k);bytes.push(buf)}}
  if(typeof v==='number'&&Number.isInteger(v)&&v>=0&&v<16){let carry='',inside=false;const key=`data-clip="${v}">`;for(let i=0;i<f.size;i+=2097152){carry+=await f.slice(i,i+2097152).text();for(;;){if(!inside){const at=carry.indexOf(key);if(at<0){carry=carry.slice(-60);break}carry=carry.slice(at+key.length);inside=true}const j=carry.indexOf('<\/script>');if(j<0){if(carry.length>5000000)throw Error('Invalid chunk');break}add(carry.slice(0,j).trim());inside=false;carry=carry.slice(j+9)}}}
@@ -167,7 +177,7 @@ $('local').onclick=()=>$('pick').click();$('pick').onchange=async e=>{const f=e.
  const extra=[],data={};let lines=null;
  if(/\.html?$/i.test(f.name)){const d=await readStudy(f);if(!Array.isArray(d.p)||d.p.length!==D.p.length||!D.p.every((v,i)=>d.p[i]===v))throw Error('Choose the matching study edition.');
  const bank=d.sounds||d.audio;Object.entries(bank).slice(0,8).forEach(([label,v],i)=>{const k='o:'+i;extra.push(new Option(label.slice(0,34),k));data[k]=v;if(d.corrected&&d.corrected[i]!=null){extra.push(new Option('Tuned · '+label.slice(0,34),'t:'+i));data['t:'+i]=d.corrected[i]}});
- if(Array.isArray(d.cues))lines=d.cues.slice(0,2000).map(c=>Array.isArray(c)?[c[0]-d.start,c[1]-d.start,c[3],c[4]]:[c.start,c.end,(c.draft?'≈ ':'')+String(c.text||'').slice(0,350),[c.ur,c.dv,c.meaning].filter(Boolean).join(' · ').slice(0,700)]);
+ if(Array.isArray(d.cues))lines=mergePaired(pairedCaptions(d));
  }else extra.push(new Option('My recording','file'));
  if(!extra.length)throw Error('Missing audio.');tracks=data;privateLines=lines;localFile=f;for(const opt of [...$('source').options])if(/:|^file$/.test(opt.value))opt.remove();$('source').append(...extra);$('source').value=extra[0].value;newSource()
  }catch{txt('paired','Could not read a match. Choose the matching study HTML or audio file.')}};
@@ -209,11 +219,217 @@ function audioManager(){if(storageBusy)return;
  myCount().then(n=>{if($('erase')&&!storageBusy&&n){show('erase',true);state('saved',`${n} recordings saved here.`)}});
  $('audioPick').onclick=()=>$('pack').click();$('pack').onchange=async e=>{const file=e.target.files[0];if(!file)return;e.target.value='';busy(true);show('confirmErase',false);try{const rows=await readPack(file);await vault(s=>{for(const [id,blob] of rows)s.put(blob,id)});await myCount();if(D)await deviceOption(true);show('erase',true);state('done',`${rows.size} recordings added. Open a study and press play.`)}catch(err){state('error',err?.message?.startsWith('Choose the original')?err.message:'Could not import. Check the ZIP, available space and browser storage settings.')}finally{busy(false)}};
  $('erase').onclick=()=>{show('confirmErase',true);show('erase',false)};
- $('confirmErase').onclick=async()=>{busy(true);show('confirmErase',false);try{await vault(s=>s.clear());if(D){if(mode==='device'){stop();audio.removeAttribute('src');audio.load();if(blobURL)URL.revokeObjectURL(blobURL);blobURL=null}await deviceOption()}await myCount();state('removed','Recordings removed from this browser.')}catch{state('error','Could not clear local audio. Clear site storage in your browser.')}finally{busy(false)}}
+ $('confirmErase').onclick=async()=>{busy(true);show('confirmErase',false);try{const keys=(await vault(null)).filter(k=>!String(k).startsWith('lyrics:'));await vault(s=>{for(const k of keys)s.delete(k)});if(D){if(mode==='device'){stop();audio.removeAttribute('src');audio.load();if(blobURL)URL.revokeObjectURL(blobURL);blobURL=null}await deviceOption()}await myCount();state('removed','Recordings removed from this browser.')}catch{state('error','Could not clear local audio. Clear site storage in your browser.')}finally{busy(false)}}
 }
 $('myAudio').onclick=$('manageAudio').onclick=audioManager;
 dlg.addEventListener('cancel',e=>{if(storageBusy)e.preventDefault()});
 window.addEventListener('pageshow',e=>{if(!slug)myCount();else if(e.persisted&&D)deviceOption(!active)});
+
+// Single-voice YIN detector shared with Sur Coach. One frame is all we keep of the mic signal.
+function detect(input, rate, gate = 0.0025) {
+  const stride = Math.max(1, Math.floor(rate / 12000)),
+    sr = rate / stride;
+  const n = Math.min(Math.floor(input.length / stride), Math.round(sr * 0.052));
+  const start = input.length - n * stride,
+    x = new Float32Array(n);
+  let energy = 0,
+    mean = 0;
+  for (let i = 0, j = start; i < n; i++) {
+    let v = 0;
+    for (let s = 0; s < stride; s++) v += input[j++];
+    v /= stride;
+    x[i] = v;
+    mean += v;
+    energy += v * v;
+  }
+  const rms = Math.sqrt(Math.max(0, energy / n - (mean / n) ** 2)),
+    empty = { hz: 0, rms, clarity: 0 };
+  if (!(rms > gate)) return empty;
+  const lo = Math.max(3, Math.floor(sr / 1100)),
+    hi = Math.min(Math.ceil(sr / 61), Math.floor(n * 0.43)),
+    w = n - hi - 1;
+  const d = new Float64Array(hi + 2),
+    r = new Float64Array(hi + 2);
+  let sum = 0;
+  for (let k = 1; k <= hi + 1; k++) {
+    let e = 0;
+    for (let j = 0; j < w; j++) {
+      const z = x[j] - x[j + k];
+      e += z * z;
+    }
+    sum += e;
+    d[k] = e;
+    r[k] = (e * k) / (sum || 1);
+  }
+  let best = 0,
+    first = 0;
+  for (let k = lo; k <= hi; k++)
+    if (r[k] <= r[k - 1] && r[k] < r[k + 1]) {
+      if (!best || r[k] < r[best]) best = k;
+      if (!first && r[k] < 0.16) first = k;
+    }
+  if (!best || r[best] > 0.28) return empty;
+  let k = first || best;
+  // A reed's 2nd harmonic can be louder than its fundamental.
+  if (
+    first &&
+    r[first] > 0.035 &&
+    r[best] < r[first] * 0.22 &&
+    Math.abs(best / first - 2) < 0.075
+  )
+    k = best;
+  const denom = d[k - 1] + d[k + 1] - 2 * d[k];
+  const lag =
+    k +
+    (denom > 0
+      ? Math.max(-0.5, Math.min(0.5, (d[k - 1] - d[k + 1]) / (2 * denom)))
+      : 0);
+  const hz = sr / lag;
+  return hz >= 61 && hz < 1100 ? { hz, rms, clarity: 1 - r[k] } : empty;
+}
+const mic={live:false,pending:false,id:0,last:null,points:[],stream:null,an:null,src:null,buf:null,updated:0,from:0};
+function signedCents(x){return (x>0?'+':x<0?'−':'')+Math.abs(x)+'¢'}
+function wipeVoice(){mic.points.length=0;mic.last=null;mic.from=t;mic.updated=0}
+function micUI(message=''){
+ const b=$('sing');press(b,mic.live);txt('micLabel',mic.live?'Mic off':mic.pending?'Cancel':'Sing along');
+ show('micBar',mic.live);show('micMsg',!!message);txt('micMsg',message);show('micOptions',mic.live);
+ if(!mic.live){show('micPanel',false);$('micOptions').setAttribute('aria-expanded','false')}
+}
+function releaseVoice(msg=''){
+ mic.id++;mic.pending=false;mic.live=false;const s=mic.stream;mic.stream=null;
+ mic.src?.disconnect();mic.an?.disconnect();s?.getTracks().forEach(k=>k.stop());mic.src=mic.an=mic.buf=null;
+ wipeVoice();micUI(msg);if(D)paint()
+}
+async function enableVoice(){
+ if(mic.live||mic.pending){releaseVoice();return}
+ if(!window.isSecureContext||fallback||!navigator.mediaDevices?.getUserMedia){micUI('Open this HTTPS link in Safari or Chrome to use your mic.');return}
+ const id=++mic.id;mic.pending=true;micUI('Allow microphone access. Audio stays here. Use headphones.');
+ try{
+  ctx??=new (window.AudioContext||window.webkitAudioContext)();const start=ctx.resume().catch(()=>{});
+  const s=await navigator.mediaDevices.getUserMedia({audio:{channelCount:{ideal:1},autoGainControl:false,echoCancellation:false,noiseSuppression:false},video:false});
+  if(mic.id!==id||document.hidden){s.getTracks().forEach(k=>k.stop());if(mic.id===id)releaseVoice();return}
+  mic.stream=s;s.getAudioTracks()[0].onended=()=>{if(mic.id===id)releaseVoice('Microphone disconnected. Tap Sing along to reconnect.')};
+  await start;if(id!==mic.id)return;if(ctx.state!=='running')await ctx.resume();if(id!==mic.id)return;
+  mic.src=ctx.createMediaStreamSource(s);mic.an=ctx.createAnalyser();mic.an.fftSize=Math.min(32768,2**Math.ceil(Math.log2(ctx.sampleRate*.056)));mic.buf=new Float32Array(mic.an.fftSize);
+  mic.began=performance.now();mic.src.connect(mic.an); // no connection to destination, MediaRecorder, file storage or network
+  mic.pending=false;mic.live=true;wipeVoice();micUI();sampleVoice(performance.now());paint()
+ }catch(e){if(id===mic.id)releaseVoice(e.name==='NotAllowedError'?'Microphone blocked. Allow it in site settings, then tap Sing along.':e.name==='NotFoundError'?'No input found. Connect a microphone and try again.':'Could not start the microphone. Check your input, then try again.')}
+}
+function sampleVoice(now){
+ if(!mic.live||now-mic.updated<15)return false;mic.updated=now;
+ mic.an.getFloatTimeDomainData(mic.buf);const out=now-mic.began<120?{hz:0,rms:0}:detect(mic.buf,ctx.sampleRate,+$('micGate').value);
+ const pos=active?clamp(current(),0,D.duration):t,rate=mode==='video'&&ytReady?yt.getPlaybackRate():speed;
+ if(pos<mic.from-.02||mic.points.length&&pos<mic.points.at(-1).x-.03)wipeVoice();
+ const x=active?Math.max(mic.from,pos-(.026+Number($('micDelay').value)/1000)*rate):pos;
+ const ref=tuned()?0:gridAt(x),target=D.p[Math.floor(x*100)]||0;
+ const raw=out.hz?6900+1200*Math.log2(out.hz/440):0,offset=Number($('register').value)*100;
+ const mapped=raw+offset,delta=target&&raw?Math.round(mapped-(target-(tuned()?gridAt(x):0))):null;
+ const row={x,f:out.hz,m:raw?(mapped-ref)/100:0,diff:delta};mic.last=row;
+ if(active&&(!mic.points.length||x>mic.points.at(-1).x+.004)){
+  mic.points.push(row);while(mic.points.length&&(mic.points[0].x<x-15||mic.points.length>1800))mic.points.shift()
+ }
+ txt('myPitch',raw?western(Math.round(raw/100))+' · '+out.hz.toFixed(1)+' Hz':out.rms>.004?'Unclear pitch':'Sing a note');
+ txt('myDiff',!raw?'':delta===null?'No target':signedCents(delta)+(Math.abs(delta)<=5?' · on pitch':delta>0?' · sharp':' · flat'));
+ $('level').value=Math.min(1,Math.sqrt(out.rms*5));return true
+}
+function drawVoice(X,Y,h){
+ if(!mic.live)return;const y=m=>clamp(Y(m),4,h-4);let prev=null;
+ g.beginPath();g.strokeStyle='#ff92d2';g.lineWidth=2.8;g.lineJoin=g.lineCap='round';
+ for(const a of mic.points){if(a.m){if(!prev?.m||a.x-prev.x>.085||Math.abs(a.m-prev.m)>4)g.moveTo(X(a.x),y(a.m));else g.lineTo(X(a.x),y(a.m))}prev=a}g.stroke();
+ const a=mic.last;if(!a?.m)return;
+ const cx=X(a.x),cy=y(a.m);g.beginPath();if(cy!==Y(a.m)){g.moveTo(cx,cy);for(const sign of [-1,1])g.lineTo(cx+sign*6,cy+(cy===4?8:-8));g.closePath()}else g.arc(cx,cy,5.4,0,Math.PI*2);
+ g.fillStyle='#ff92d2';g.fill();g.lineWidth=1.4;g.strokeStyle='#301a32';g.stroke()
+}
+$('sing').onclick=enableVoice;$('micOptions').onclick=()=>{show('micPanel',$('micPanel').hidden);$('micOptions').setAttribute('aria-expanded',String(!$('micPanel').hidden))};
+$('clearMic').onclick=()=>{wipeVoice();paint()};for(const key of ['register','micDelay','micGate'])$(key).onchange=()=>{wipeVoice();paint()};
+window.addEventListener('pagehide',()=>{if(mic.live||mic.pending)releaseVoice()});document.addEventListener('visibilitychange',()=>{if(document.hidden&&(mic.live||mic.pending))releaseVoice('Microphone off while away. Tap Sing along to restart.')});
+
+// Clip-relative, half-open cue intervals. A blank public slot is timing, never a guessed lyric.
+let bookLines=null,onLyrics=false,lastLine=null,lastToken=-2,displayed=null,lyricRows=new Map(),clockHash;
+const cueClock=x=>clock(x)+'.'+Math.floor((x+1e-8)%1*10),isLocal=l=>l?.[6]==='local';
+function linesForStudy(){return bookLines?.length?bookLines:privateLines?.length?privateLines:D.lines}
+function mergePaired(lines){if(!lines.length)return null; // Merge only the exact intervals of this edition.
+const merged=D.lines.slice();let paired=0;
+ for(const row of lines){const i=merged.findIndex(v=>Math.abs(v[0]-row[0])<.015&&Math.abs(v[1]-row[1])<.015);if(i<0)continue;
+ if(!row[2]||row[2]==='undefined'||row[4].length>100)continue;
+ if(!isLocal(merged[i])&&merged[i][6]!=='line')continue;
+ if(isLocal(merged[i])||merged[i][2]===row[2]){merged[i]=[merged[i][0],merged[i][1],row[2],row[3],row[4],row[5],row[6]];paired++}}
+ return paired?merged:null}
+function writeGloss(el,s){el.replaceChildren();const parts=String(s||'').split(' · ');for(const [i,p] of parts.entries()){if(!p)continue;const z=node('bdi',p);z.dir='auto';if(i)el.append(' · ');el.append(z)}}
+function pairedCaptions(d){return d.cues.slice(0,2000).map(c=>{
+ if(Array.isArray(c)){const off=d.start;return [c[0]-off,c[1]-off,String(c[3]).slice(0,350),String(c[4]).slice(0,400),(c[5]||[]).map((at,i)=>[at-off,c[3].split(' ')[i]]),true,'line']}
+ return [c.start,c.end,String(c.text||'').slice(0,350),[c.ur,c.dv,c.meaning].filter(Boolean).join(' · ').slice(0,700),(c.words||[]).map(w=>[w.at,String(w.text).slice(0,120)]),!!c.draft,'line']
+})}
+// A pitch-derived exercise for private-text intervals. This is explicitly not a transcription.
+let solfegeCache=new Map(),solfegeSa=-1;
+function practiceNotes(l){
+ if(solfegeSa!==sa){solfegeCache.clear();solfegeSa=sa}if(solfegeCache.has(l))return solfegeCache.get(l);
+ const tokens=[];let last=0,n=0,rest=0;
+ for(let i=Math.round(100*l[0]);i<Math.round(100*l[1]);i++){
+  const v=D.p[i],u=v?(v-gridAt(i/100))/100:0,k=!u?0:last&&Math.abs(u-last)<.62?last:Math.round(u);
+  if(!k){if(++rest>8){last=0;n=0}continue}rest=0;
+  if(k!==last){last=k;n=1}else n++;
+  if(n===10){tokens.push([i/100-.09,syllables[(k-sa+120)%12]])}
+ }
+ solfegeCache.set(l,tokens);return tokens
+}
+function labelFor(l,i){if(!isLocal(l))return l[2];let c='';for(const ch of D.chapters){if(ch[0]>l[0]+.1)break;c=ch[1]}return (c?c+' · ':'')+'Line '+(i+1)}
+function cueAt(rows,x){let a=0,b=rows.length;while(a<b){const m=(a+b)>>>1;if(x<rows[m][0])b=m;else a=m+1}return a&&x<rows[a-1][1]?a-1:-1}
+let manualScrollUntil=0;for(const kind of ['touchstart','wheel'])$('items').addEventListener(kind,()=>{manualScrollUntil=performance.now()+6000},{passive:true});
+function displayLine(l){if(displayed)displayed.classList.remove('current');displayed=lyricRows.get(l);if(!displayed)return;displayed.classList.add('current');const list=$('items');if(!list.matches(':hover')&&!list.contains(document.activeElement)&&performance.now()>manualScrollUntil){
+ const r=displayed.getBoundingClientRect(),b=list.getBoundingClientRect();if(r.bottom>b.bottom||r.top<b.top)list.scrollTop+=r.top-b.top-60}}
+function renderWords(v){
+ const all=linesForStudy(),i=cueAt(all,t),l=all[i],notes=isLocal(l)?practiceNotes(l):null,tokens=notes||l?.[4]||[];let k=-1;while(k+1<tokens.length&&tokens[k+1][0]<=t)k++;
+ if(l!==lastLine||lastToken!==k||!l){
+  if(l!==lastLine&&onLyrics)displayLine(l);lastLine=l;lastToken=k;
+  if(!l){let ch;for(const c of D.chapters){if(c[0]>t)break;ch=c}const h=loop||D.loops.find(r=>r[0]<=t&&t<r[1]),next=all.find(r=>r[0]>t);
+   txt('cueHint','');txt('phrase',h?.[2]||ch?.[1]||D.title);txt('gloss',h&&(tuned()&&h[4]||h[3])||(!v?'No clear pitch here. Choose a phrase to jump ahead.':'Follow the gold line · tap the chart to seek'));txt('nextLine',next&&!isLocal(next)&&next[0]-t<6?'Next · '+next[2]:'');return}
+  const tag=notes?.length?'Sargam from pitch':l[6]==='review'?'Listening passage':l[6]==='music'?'Instrumental':isLocal(l)?'Timed line':l[5]?'Approx.':tokens.length?'Word cues':'Lyrics';
+  txt('cueHint',tag+' · '+cueClock(l[0]));const el=$('phrase');el.replaceChildren();
+  if(tokens.length){const first=notes?Math.max(0,k-3):0;tokens.slice(first,notes?first+8:tokens.length).forEach(([at,s],j)=>{const z=node('span',s,j+first===k?'sung':'');if(j)el.append(' ');el.append(z)})}else txt('phrase',labelFor(l,i));
+  writeGloss($('gloss'),isLocal(l)?'Lyrics → My lyrics for local text.':l[3]);
+  const next=all[i+1];txt('nextLine',next&&!isLocal(next)&&!l[3]&&next[0]-l[1]<3?'Next · '+next[2]:'');
+ }
+}
+function lyricIndex(){
+ const all=linesForStudy(),list=$('items'),q=norm($('findLine').value);list.classList.add('lyricList');list.replaceChildren();lyricRows.clear();
+ const n=all.filter(isLocal).length;txt('lyricStatus',(all===bookLines?'My lyrics · ':all===privateLines?'Paired text · ':'')+all.length+' cues'+(n?' · '+n+' need local text. Import your lyrics or pair the full study.':'. Tap a line to start, or ↻ to loop it.')+(all.some(x=>x[5])?' ≈ marks estimates.':''));
+ $('textSources').replaceChildren();const ref={"das-main":["Lyric reference · versions vary","https://kikehnde.com/songs/das-main-ki-pyar-wichon-khatya-lal-chand-yamla-jatt"],"shikwa": ["Iqbal’s Shikwa · poem", "https://www.rekhta.org/nazms/shikva-kyuun-ziyaan-kaar-banuun-suud-faraamosh-rahuun-allama-iqbal-nazms"], "teri-soorat": ["The Khusrau Circle · text and translation", "https://www.khusrau.com/main-sharaabi"], "sun-charkhe": ["Lyric reference · versions vary", "https://www.songlyrics.com/nusrat-fateh-ali-khan/sun-charkhe-di-mithi-mithi-ghook-lyrics/"]}[D.id];if(ref){const a=node('a',ref[0]+' ↗');a.href=ref[1];a.target='_blank';a.rel='noopener noreferrer';$('textSources').append(a)}
+ all.forEach((l,i)=>{
+  const label=labelFor(l,i);if(q&&!norm(label+' '+l[3]+' '+clock(l[0])).includes(q))return;
+  const div=node('div',null,'lyricRow'),btn=node('button',null,'fromLine'),again=node('button','↻','repeatLine'),body=node('div');
+  div.append(btn,again);btn.append(node('span',cueClock(l[0])),body);body.append(node('strong',(l[5]?'≈ ':'')+label));if(isLocal(l)){const seq=practiceNotes(l);if(seq.length)body.append(node('small','Sargam · '+seq.slice(0,8).map(p=>p[1]).join(' ')+(seq.length>8?' …':'')))}if(l[3]){const note=node('small');writeGloss(note,l[3]);body.append(note)}
+  again.setAttribute('aria-label','Loop line at '+cueClock(l[0]));press(again,!!loop&&loop[0]===l[0]&&loop[1]===l[1]);
+  function jump(repeat){mark=null;loop=repeat?[l[0],l[1],label]:null;seek(l[0],true);for(const b of list.querySelectorAll('.repeatLine[aria-pressed=true]'))press(b,false);if(repeat)press(again,true);if(innerWidth<=930)document.querySelector('.panel').scrollIntoView({block:'start'})}
+  btn.onclick=()=>jump(false);again.onclick=()=>{if(again.getAttribute('aria-pressed')==='true'){loop=null;controls();press(again,false)}else jump(true)};lyricRows.set(l,div);list.append(div)
+ });if(!lyricRows.size)list.append(node('p','No matching lines.','empty'));displayLine(all[cueAt(all,t)])
+}
+$('lyrics').onclick=()=>{onLyrics=true;items()};$('findLine').oninput=lyricIndex;
+async function binding(p){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(p))))].map(b=>b.toString(16).padStart(2,'0')).join('')}
+function verifyLines(sheet,m){
+ const need=v=>{if(!v)throw Error('Invalid timed lyrics')},str=(s,max)=>typeof s==='string'&&s.length<=max&&!/[<>\x00-\x08\u202a-\u202e]|(?:file|javascript|data|https?):/i.test(s);
+ need(m&&sheet.id===m.id&&Array.isArray(sheet.lines)&&sheet.lines.length>0&&sheet.lines.length<=2000);let end=0;
+ for(const r of sheet.lines){need(Array.isArray(r)&&r.length===7);const [a,b,text,note,words,draft,kind]=r;
+  need(Number.isFinite(a)&&Number.isFinite(b)&&end<=a&&b>a&&b<=m.duration+.001&&str(text,350)&&text.trim()&&str(note,700)&&typeof draft==='boolean'&&['music','exercise','vowel','line','review'].includes(kind)&&Array.isArray(words)&&words.length<=100);end=b;let prev=-1;
+  for(const w of words){need(Array.isArray(w)&&w.length===2&&Number.isFinite(w[0])&&w[0]>=a&&w[0]<b&&w[0]>prev&&str(w[1],120)&&w[1].trim());prev=w[0]}
+  if(words.length)need(norm(words.map(x=>x[1]).join(' '))===norm(text));
+ }
+}
+async function loadWords(){if(!D)return;bookLines=null;try{const s=await vault('lyrics:'+D.id);if(s){verifyLines(s,D);clockHash??=await binding(D.p);if(s.clock===clockHash)bookLines=s.lines}}catch{}lastLine=null;if(onLyrics)lyricIndex();paint()}
+async function lyricManager(){
+ if(storageBusy)return;modal('My lyrics',`<p>Import a Sur Study lyrics file once for all matching songs. Words and translations stay in this browser. Shared links contain no private text.</p><button class="cta" id="chooseLyrics">Import lyrics JSON</button><input id="lyricFile" type="file" accept=".json,application/json" hidden><p id="lyricMsg" role="status"></p><button id="deleteLyrics" class="light" hidden>Remove my lyrics</button><button hidden id="confirmLyrics" class="light">Confirm removal</button><p>A matching study HTML can also supply captions for this visit through Pair file. Clearing site data removes saved lyrics.</p>`);
+ const state=(k,msg)=>{if(!$('lyricMsg'))return;txt('lyricMsg',msg);$('lyricMsg').dataset.state=k};function busy(v){storageBusy=v;$('close').disabled=$('chooseLyrics').disabled=$('deleteLyrics').disabled=v}
+ const saved=async()=>{try{return (await vault(null)).filter(k=>String(k).startsWith('lyrics:'))}catch{return []}};
+ $('chooseLyrics').onclick=()=>$('lyricFile').click();$('lyricFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;busy(true);show('confirmLyrics',false);try{
+  if(f.size>6000000)throw Error();const v=JSON.parse(await f.text());if(v.format!=='sur-lyrics-1'||!Array.isArray(v.studies)||!v.studies.length||v.studies.length>catalog.length)throw Error();const used=new Set();
+  for(const s of v.studies){const m=catalog.find(m=>m.id===s.id);verifyLines(s,m);if(used.has(s.id)||s.clock!==m.clock)throw Error();used.add(s.id)}
+  await vault(store=>{for(const s of v.studies)store.put({id:s.id,lines:s.lines,clock:s.clock},'lyrics:'+s.id)});await loadWords();show('deleteLyrics',true);state('saved',used.size+' studies saved. Open Lyrics in a study to jump to a line.')
+ }catch{state('error','Check the lyrics file, edition and available browser storage.')}finally{busy(false)}};
+ $('deleteLyrics').onclick=()=>{show('deleteLyrics',false);show('confirmLyrics',true)};$('confirmLyrics').onclick=async()=>{busy(true);try{const keys=await saved();await vault(s=>{for(const k of keys)s.delete(k)});await loadWords();state('removed','Local lyrics removed.');show('confirmLyrics',false)}catch{state('error','Could not remove lyrics. Check browser storage.')}finally{busy(false)}};
+ const keys=await saved();if(keys.length&&$('lyricMsg')&&!storageBusy&&!$('lyricMsg').dataset.state){show('deleteLyrics',true);state('present',keys.length+' studies with lyrics on this device.')}
+}
+$('myLyrics').onclick=$('importText').onclick=lyricManager;
+window.addEventListener('pageshow',e=>{if(e.persisted&&D)loadWords()});
 
 const axisWidth=75,western=k=>noteNames[(k+120)%12]+(Math.floor(k/12)-1);
 // Keep two matching columns on every visible grid line. The label selection is
@@ -240,14 +456,13 @@ function paint(){if(!D)return;const w=graph.clientWidth,h=graph.clientHeight;if(
  drawAxis(w,h,Y,sw,line);
  g.save();g.beginPath();g.rect(axisWidth,0,w-axisWidth,h);g.clip();for(let x=Math.ceil(left);x<left+span;x++)if(x>=0&&x<=D.duration)line(X(x),3,X(x),h-3,'#c1ece115');if(loop){g.fillStyle='#f0c77b12';g.fillRect(X(loop[0]),0,(loop[1]-loop[0])*unit,h);for(const x of loop.slice(0,2))line(X(x),0,X(x),h,'#f0c77b77')}
  for(const [lane,color,thick] of [[D.s,'#7dd8c3',1.8],[D.p,'#ffd18a',2.65]]){if(!lane?.length)continue;let prev=0;g.lineWidth=thick;g.strokeStyle=color;g.lineJoin=g.lineCap='round';g.beginPath();for(let i=Math.max(0,Math.floor(left*100));i<Math.min(lane.length,(left+span)*100+2);i++){let v=lane[i];if(v){const x=X(i/100),y=Y((v-gridAt(i/100))/100);if(!prev||Math.abs(prev-v)>400)g.moveTo(x,y);else g.lineTo(x,y)}prev=v}g.stroke()}
- line(X(t),0,X(t),h,'#fff4ce99',1.3);const i=Math.min(D.p.length-1,Math.floor(t*100)),v=D.p[i];if(v){let k=Math.round((v-ref)/100);g.beginPath();g.arc(X(t),Y((v-ref)/100),5,0,2*Math.PI);g.fillStyle='#fff8dc';g.fill();txt('swara',sw(k));txt('note',western(k)+' · '+hz(v-(tuned()?ref:0)).toFixed(1)+' Hz')}else{txt('swara','—');txt('note','Rest / unclear')}g.restore();
- updateRecordingLink();txt('now',clock(t));$('scrub').value=t;const cue=(privateLines?.length?privateLines:D.lines).find(l=>l[0]<=t&&t<l[1]),ch=D.chapters.filter(c=>c[0]<=t).pop(),near=D.loops.find(l=>l[0]<=t&&t<l[1]);const hint=loop||near;
- txt('phrase',cue?.[2]||hint?.[2]||ch?.[1]||D.title);txt('gloss',cue?.[3]||(hint&&(tuned()&&hint[4]||hint[3]))||(!v?'No clear pitch here. Choose a phrase to jump ahead.':D.offset?'Source '+clock(t+D.offset):'Follow the gold line · tap the chart to seek'));
+ line(X(t),0,X(t),h,'#fff4ce99',1.3);const i=Math.min(D.p.length-1,Math.floor(t*100)),v=D.p[i];if(v){let k=Math.round((v-ref)/100);g.beginPath();g.arc(X(t),Y((v-ref)/100),5,0,2*Math.PI);g.fillStyle='#fff8dc';g.fill();txt('swara',sw(k));txt('note',western(k)+' · '+hz(v-(tuned()?ref:0)).toFixed(1)+' Hz')}else{txt('swara','—');txt('note','Rest / unclear')}drawVoice(X,Y,h);g.restore();
+ txt('tuning',tuned()?'Tuned · '+signedCents(-ref):ref?'Source '+signedCents(ref):'Concert · 0¢');updateRecordingLink();txt('now',clock(t));$('scrub').value=t;renderWords(v);
 }
-function raf(){if(active&&Math.floor(t*60)!==frame){frame=Math.floor(t*60);paint()}requestAnimationFrame(raf)}
-function items(){const list=$('items');list.replaceChildren();press($('exercises'),!sections);press($('index'),sections);const a=sections?D.chapters:D.loops;
+function raf(){if(sampleVoice(performance.now())||active&&Math.floor(t*60)!==frame){frame=Math.floor(t*60);paint()}requestAnimationFrame(raf)}
+function items(){show('lyricTools',onLyrics);press($('lyrics'),onLyrics);if(onLyrics){press($('exercises'),false);press($('index'),false);lyricIndex();return}const list=$('items');list.classList.remove('lyricList');lyricRows.clear();list.replaceChildren();press($('exercises'),!sections);press($('index'),sections);const a=sections?D.chapters:D.loops;
  a.forEach((l,i)=>{const btn=node('button'),body=node('div');btn.append(node('span',clock(l[0])),body);body.append(node('strong',sections?l[1]:l[2]));if(!sections){body.append(node('small',tuned()&&l[4]||l[3]));press(btn,loop===l)}btn.onclick=()=>{if(!sections&&loop===l){loop=null;controls();items();return}loop=sections?null:l;mark=null;seek(l[0],true);items();if(innerWidth<931)document.querySelector('.stage').scrollIntoView({block:'start'})};list.append(btn)})}
-$('exercises').onclick=()=>{sections=false;items()};$('index').onclick=()=>{sections=true;items()};
+$('exercises').onclick=()=>{onLyrics=sections=false;items()};$('index').onclick=()=>{onLyrics=false;sections=true;items()};
 async function init(){if(!slug){library();return}show('home',false);show('player',true);const m=catalog.find(x=>x.id===slug);if(!m){txt('loading','Study not found. Return to the library to choose another.');return}
  try{const res=await fetch(`lessons/${m.id}.json?v=${m.rev}`);if(!res.ok)throw Error();const d=await res.json();if(d.id!==m.id||!d.p?.length)throw Error();D=d;
  document.title=D.title+' · Sur Study';$('share').setAttribute('aria-label','Share study');$('cover').src='assets/'+m.cover+'.webp';txt('title',D.title);txt('artist',D.artist||D.kind);txt('detail',[D.detail,D.by?'Study by '+D.by:''].filter(Boolean).join(' · '));saveBtn($('psave'),D);show('loading',false);show('lesson',true);
@@ -255,7 +470,7 @@ async function init(){if(!slug){library();return}show('home',false);show('player
  const first=D.p.findIndex(Boolean)/100;t=params.has('t')?clamp(Number(params.get('t'))||0,0,D.duration):first>3?first-.22:0;const end=Number(params.get('end'));if(end>t+.1&&end<=D.duration+.001)loop=D.loops.find(l=>Math.abs(l[0]-t)<.002&&Math.abs(l[1]-end)<.002)||[t,end,'Shared loop'];
  $('source').add(new Option('Pitch guide','guide'));if(D.grid.some(k=>k[1]))$('source').add(new Option('Tuned guide','tuned'));if(D.video){$('source').add(new Option('Recording · YouTube','video'));show('watch',true)}
  txt('credits',[D.by?'Study by '+D.by+'.':'',D.offset?'The excerpt begins at '+clock(D.offset)+' in the source.':'',D.grid.some(a=>a[1])?'Tuned guide adjusts the measured contour to the concert grid. The default guide keeps the recorded pitch.':'',D.video?'Play recording loads YouTube when no file is paired. Playback may differ from the analyzed edition.':''].join(' '));if(D.id==='shikwa')$('credits').append(' The Classical Hind transfer matches this performance. Video timing is estimated from two waveform matches.');if(D.id==='das-main')$('credits').append(' The video is the source performance, not the Modern 01 remaster.');if(D.id==='teri-soorat'){const a=node('a','Text reference · The Khusrau Circle ↗');a.href='https://www.khusrau.com/main-sharaabi';a.target='_blank';a.rel='noopener noreferrer';$('credits').append(' ',a)}
- show('index',D.chapters.length>0);txt('exercises','Phrases · '+D.loops.length);txt('index','Sections · '+D.chapters.length);scale();items();controls();paint();soundHint();await deviceOption(true);new ResizeObserver(paint).observe(graph);raf();setInterval(()=>{if(active)progress()},4000)
+ show('index',D.chapters.length>0);txt('exercises','Phrases · '+D.loops.length);txt('index','Sections · '+D.chapters.length);scale();items();controls();paint();soundHint();await Promise.all([deviceOption(true),loadWords()]);new ResizeObserver(paint).observe(graph);raf();setInterval(()=>{if(active)progress()},4000)
  }catch(e){console.error(e);show('lesson',false);show('loading',true);txt('loading','Could not open this study. Reconnect and reload, or go back to the library.')}}
 init();if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>

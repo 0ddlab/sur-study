@@ -9,6 +9,12 @@ title: "Study suggestion: "
 
 **Link to the study-only JSON** (public, no recording, personal data or full lyrics)
 
+**Exact public performance link and excerpt start / end**
+
+**Sa and detune in cents** (note any change points, reference or uncertainty)
+
+**Lyric status** (languages, timestamps, permission; send the actual private text separately)
+
 **Practice focus or correction notes**
 
 - [ ] I have permission for these study annotations to be published on Sur Study.
