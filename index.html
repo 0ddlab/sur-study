@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-RZBad2PCjzK729HqttAfODWe3Ru6f40Nlhufbyltv4E=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-aDWdrg96C1Of9EAyXfNFZkT6WFN6Bm0pXpWSSzPpYDM=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
 <meta name="description" content="Follow a melody in sargam, hear every bend and loop a phrase at your own speed. A community library of interactive singing studies.">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="Sur Study · Practice library"><meta property="og:description" content="A collection of interactive pitch studies for voice and harmonium."><meta property="og:image" content="https://0ddlab.github.io/sur-study/assets/share.jpg">
 <link rel="icon" href="assets/touch.png"><link rel="apple-touch-icon" href="assets/touch.png"><link rel="manifest" href="manifest.webmanifest"><style>@font-face{font-family:DM;src:url(assets/dm.woff2);font-weight:400 750;font-display:swap}@font-face{font-family:Fraunces;src:url(assets/fraunces.woff2);font-weight:400 650;font-display:swap}
@@ -21,31 +21,55 @@ dialog{color:inherit;border:none;border-radius:20px;background:var(--paper);widt
 #myLyrics,#importText,#textSources a{color:var(--rust);padding:0;white-space:nowrap}#myLyrics{border-left:1px solid var(--line);padding-left:13px}.tabs{gap:0;justify-content:space-between}.tabs button{font-size:14px}.tabs button[aria-pressed=true]{font-weight:700}.lyricActions{display:flex;align-items:center;gap:10px}#findLine{padding:8px 12px;min-height:42px;flex:1;font-size:14px;border:1px solid var(--line);border-radius:20px}#lyricStatus,#textSources{color:var(--muted);font-size:13px;line-height:1.5;margin:9px 0}#textSources a{display:block;text-decoration:underline;white-space:normal}.lyricRow{display:flex;align-items:stretch;border-bottom:1px solid var(--line)}#items .lyricRow button{border-bottom:none}#items .fromLine{padding:10px 4px;flex:1;overflow-wrap:anywhere;gap:8px}#items .fromLine strong{font-weight:550}#items .repeatLine{justify-content:center;align-items:center;width:44px;min-width:44px;padding:0;color:var(--rust);font-size:24px}.lyricRow.current{background:#ede9dd}.lyricRow.current .fromLine{box-shadow:inset 3px 0 var(--rust)}#items .fromLine>span{min-width:44px;text-align:center}#cueHint{font-size:11px;letter-spacing:.03em;color:#f4cf95}#nextLine{color:#c1dbd6;margin-top:3px;font-size:13px}#nextLine:empty,#gloss:empty{display:none}#phrase .sung{color:#ffdb93;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}#phrase{line-height:1.45}#lyricMsg[data-state=error]{color:var(--rust)}#items.lyricList{max-height:min(68vh,680px);overscroll-behavior:contain;scroll-padding:40px}#practice{min-width:0}#items .lyricRow small{overflow-wrap:anywhere}#items .lyricRow small[dir=rtl]{text-align:right}#lyricTools{border-bottom:1px solid var(--line)}
 @media(max-width:760px){.myrack{gap:10px}.myrack #myLyrics{padding-left:9px}.myrack #myAudio,.myrack #myLyrics{font-size:13px}.myrack span{font-size:11px}.tabs button{font-size:14px}#nextLine{font-size:12px}#items.lyricList{max-height:58svh;overscroll-behavior:auto}#lyricStatus{font-size:12px}#findLine{font-size:16px}#caption{min-height:83px}}
 @media(max-width:365px){.myrack #myAudio svg{display:none}.myrack #available{font-size:10px}.tabs button{font-size:13px}}
+
+#keyInvite{display:inline-flex;align-items:center;min-height:44px;color:var(--rust);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.panel #harmonium{border:1px solid #91c7df;border-radius:24px;color:#c9eaff;padding:0 14px}
+.panel #harmonium[aria-pressed=true],#reedPanel #soloKeys{background:#bbe5ff;color:#123339}
+#reedPanel{font-size:13px;border-block:1px solid #ffffff28;padding:8px 0 5px;margin-top:6px;--r0:#8bd5ff;--r1:#ceb4ff;--r2:#aff0a9}
+.keyRow,#keyRoles,#keyBed{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.keyRow{margin-bottom:5px}.panel #reedPanel button,.panel #reedPanel select{min-height:38px;height:auto;border:1px solid #80a39f80;border-radius:9px;padding:0 9px;font-size:13px;font-weight:600;justify-content:center}
+#reedPanel select{max-width:100%;background:transparent;color:inherit}#reedPanel #keySet{flex:auto}#reedPanel #keySet:disabled{opacity:1}
+#reedPanel [aria-pressed=true]{background:var(--lit,#fde0a6);color:#123339}#reedPanel #midiKeys{margin-left:auto}#reedPanel #keyRoles [aria-pressed=false]{text-decoration:line-through;color:#c3d5ce}
+#keyReadout{min-height:23px;display:flex;flex-wrap:wrap;gap:3px 11px;align-items:center;font-weight:600;font-size:14px;margin:3px 0}#keyStatus,#keyHelp{font-size:12px;color:#c0dcd6;line-height:1.4}#keyStatus{padding-top:5px}#keyHelp.gap{color:#ffda9b}
+#keyBed{flex-wrap:nowrap;height:78px}#reedPanel #keyBed>button{height:100%;font-size:19px;width:32px;padding:0;background:#163f40}
+#piano{flex:auto;height:100%;position:relative;user-select:none;-webkit-user-select:none;touch-action:none;-webkit-touch-callout:none}
+#reedPanel #piano button{position:absolute;top:0;display:flex;align-items:flex-end;background:linear-gradient(#dbcfc0,#fff9ec 70%);border:1px solid #314341;border-radius:0 0 5px 5px;color:#304541;min-width:0;height:100%;padding:0 0 4px;min-height:0;font-size:11px;line-height:1;box-shadow:inset 0 -3px #0002}
+#reedPanel #piano .black{height:61%;z-index:1;color:#fff;background:linear-gradient(#122221,#233d39);border-color:#091b1a;box-shadow:inset 0 -4px #0006}
+#reedPanel #piano .target{background:var(--lit);color:#123339}#reedPanel #piano .mine{background:#ffd394;color:#173a36}
+#reedPanel #piano button:focus-visible{outline:3px solid #f77759;outline-offset:-3px}
+@media(max-width:600px){#keyBed{height:72px}.panel #reedPanel button,.panel #reedPanel select{font-size:12px;padding-inline:6px;min-height:39px}.panel #harmonium{font-size:13px;padding-inline:10px}#reedPanel #keyBed>button{width:26px}.panel:has(#reedPanel:not([hidden])) #graph{height:clamp(175px,23svh,204px)}}
+@media(max-width:390px){.panel #reedPanel button,.panel #reedPanel select{padding-inline:4px}.keyRow,#keyRoles{gap:3px}#reedPanel #piano button{font-size:10px}#reedPanel #keyBed>button{width:23px}}
 </style></head>
 <body><header><div class="bar wrap"><a class="brand" href="./" aria-label="Sur Study home"><svg viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><g id="petals"></g><circle cx="22" cy="22" r="4" fill="currentColor"/></svg>Sur Study</a><div class="hrow"><button id="contribute" class="light"><i data-i="add"></i>Contribute</button><button id="share" class="light share" aria-label="Share library"><i data-i="share"></i><span>Share</span></button></div></div></header>
 <main id="home" class="wrap"><noscript>Open this link in a browser with JavaScript enabled to play the studies.</noscript>
 <section class="hero" id="hero"><div class="hero-art"></div><div class="inner"><div class="tag"><i data-i="spark"></i> Featured study</div><h1>Haq Ali Ali Haq</h1><p>Ustad Nusrat Fateh Ali Khan</p><div class="sub">Harrow, 1985 <b>·</b> Study by Karan</div><div class="hrow"><a class="cta" href="?s=haq-ali-ali">Open study <i data-i="right"></i></a><button id="hsave" class="save" aria-label="Save featured study"></button></div></div><div class="edition">01 &nbsp; / &nbsp; HARROW</div></section>
 <section aria-label="Study catalogue"><div class="top"><h2>Library <small id="total"></small></h2><div class="tools"><label class="search"><i data-i="find"></i><input id="query" type="search" aria-label="Search library" placeholder="Search title, artist or contributor"></label><button class="light" aria-pressed="false" id="saved"><i data-i="save"></i>Saved</button></div></div>
 <div class="myrack"><button id="myAudio"><i data-i="folder"></i>My audio</button><button id="myLyrics">My lyrics</button><span id="available">Add recordings for offline listening</span></div>
-<div id="resume" hidden></div><div id="status" class="sr" role="status"></div><div id="list"></div></section>
+<a id="keyInvite" href="?s=shikwa&amp;t=49.28&amp;end=50.65&amp;keys=backing">Try harmonium · Shikwa opening ↗</a><div id="resume" hidden></div><div id="status" class="sr" role="status"></div><div id="list"></div></section>
 </main>
 <main class="wrap" id="player" hidden><a class="back" href="./"><i data-i="back"></i> Library</a>
 <div id="loading" role="status">Opening study…</div>
 <div id="lesson" hidden><div class="identity"><img id="cover" alt=""><div><h1 id="title"></h1><p id="artist"></p><p id="detail"></p></div><button id="psave" class="save"></button></div>
 <div class="desk"><section aria-label="Practice player" class="stage"><div class="recordbar" id="recordbar" hidden><button id="listen" class="recordplay"><i data-i="play"></i><span id="listenLabel">Play recording</span></button><a id="watch" hidden rel="noopener noreferrer" target="_blank">YouTube ↗</a></div>
 <div id="video" hidden><div id="yt"></div></div><div id="videoMsg" role="status" hidden></div><div class="panel">
-<div class="singRow"><button id="sing" aria-pressed="false" title="Use headphones. Voice pitch stays in this tab."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg><span id="micLabel">Sing along</span></button><span id="tuning"></span><button hidden id="micOptions" aria-controls="micPanel" aria-expanded="false">Settings</button></div>
+<div class="singRow"><button id="sing" aria-pressed="false" title="Use headphones. Voice pitch stays in this tab."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg><span id="micLabel">Sing along</span></button><button id="harmonium" aria-expanded="false" aria-pressed="false" aria-controls="reedPanel">Harmonium</button><span id="tuning"></span><button hidden id="micOptions" aria-controls="micPanel" aria-expanded="false">Settings</button></div>
 <div id="micMsg" hidden role="status"></div><div id="micPanel" hidden><label>Compare <select id="register"><option value="0">As sung</option><option value="12">I sing an octave lower</option><option value="-12">I sing an octave higher</option></select></label><label>Input delay <select id="micDelay"><option value="0">0 ms</option><option value="40" selected>40 ms</option><option value="80">80 ms</option><option value="120">120 ms</option><option value="180">180 ms</option><option value="250">250 ms</option><option value="350">350 ms</option></select></label><label>Room <select id="micGate"><option value="0.001">Quiet</option><option value="0.0025" selected>Normal</option><option value="0.012">Loud</option></select></label><button id="clearMic">Clear trace</button><small>Use headphones. Pink is your voice; gold is the melody. Register moves the pink line, not the sound. Raise delay if your trace appears late. No mic audio is saved or sent.</small></div>
 <div id="micBar" hidden><span>You</span><meter min="0" max="1" value="0" id="level" aria-label="Microphone level"></meter><span id="myPitch"></span><strong id="myDiff"></strong></div>
 <div class="readout"><div><strong id="swara">–</strong><span id="note"></span></div><div class="hrow"><label>Sa <select id="sa" aria-label="Sa reference"></select></label><label><select id="zoom" aria-label="Chart window"><option value="4">4 sec</option><option value="8" selected>8 sec</option><option value="14">14 sec</option></select></label></div></div>
 <canvas id="graph" aria-label="Pitch in sargam and Western notes with octaves. Gold is the main pitch, mint marks a second pitch where detected. Pink is your microphone. Tap to seek."></canvas>
+<section id="reedPanel" aria-label="Harmonium practice" hidden>
+<div class="keyRow"><button type="button" id="soloKeys">Play keys</button><select id="keySet" aria-label="Harmonium part"><option value="backing">Backing estimate</option><option value="melody">Melody keys</option></select><button id="nextKey" title="Jump to the next note">Next note</button></div>
+<div class="keyRow"><div id="keyRoles" role="group" aria-label="Estimated parts"></div><button id="mixKeys" aria-pressed="false" title="Also hear these notes over the selected guide or recording">Layer keys</button><button id="midiKeys" title="Save selected parts as a MIDI file">MIDI ↓</button></div>
+<div id="keyHelp"></div><div id="keyReadout"></div>
+<div id="keyBed"><button id="lowerKeys" aria-label="Lower keyboard one octave">−</button><div id="piano" role="group" aria-label="Play the harmonium"></div><button id="higherKeys" aria-label="Raise keyboard one octave">+</button></div>
+<div id="keyStatus" role="status">Tap or slide to play · Achi Sur</div></section>
 <div id="caption"><div id="cueHint"></div><div id="phrase"></div><div id="gloss"></div><div id="nextLine"></div></div>
 <div class="time"><span id="now"></span><input type="range" id="scrub" min="0" step=".01" aria-label="Position in study"><span id="len"></span></div>
 <div class="transport"><label class="speed"><select id="rate" aria-label="Playback speed"><option value=".5">0.5×</option><option value=".65">0.65×</option><option value=".75">0.75×</option><option value=".85">0.85×</option><option value="1" selected>1×</option></select></label><div class="hrow"><button id="minus" aria-label="Back 3 seconds"><i data-i="rew"></i></button><button id="play" aria-label="Play"></button><button id="plus" aria-label="Forward 3 seconds"><i data-i="fwd"></i></button></div><button id="loop" aria-label="Set loop start" title="Set A, then B to loop" aria-pressed="false">A–B</button></div>
 <div id="loopbar" hidden></div></div>
 <div class="audio"><div class="hrow"><label class="switch"><i data-i="sound"></i><select id="source" aria-label="Sound source"></select></label><button class="light" id="local"><i data-i="folder"></i>Pair file</button><input type="file" accept="audio/*,.html,.htm" id="pick" hidden></div>
 <p id="how"></p><div id="paired" role="status"></div><button id="manageAudio"><i data-i="folder"></i>My audio</button></div>
-<details id="about"><summary>How to use this study</summary><p>Play recording uses your imported copy first, otherwise the matching YouTube performance. The round play button follows the selected sound. Pitch guide is synthesized. Gold follows the main pitch; mint shows a possible second pitch. Gaps mean no clear reading. Sa is a movable reference, not a raag label. The left columns pair sargam with Western notes and octaves. Changing Sa only relabels the sargam.</p><p>Use headphones, tap Sing along and allow mic access. Play the guide or a recording and match the gold line. Pink shows your voice; the gap in cents follows the moving melody. Positive means sharp. No target is scored in a rest. Pause to review. Settings lets you sing an octave above or below, compensate for input delay or clear your trace. Tap Mic off or leave the tab to release your input. Your voice is analyzed on this device only; no mic recording is made.</p><p>Choose a phrase to repeat it. Or tap A–B at the start, B at the end and the lit loop button to clear. Tap the pitch chart to seek. The share button can link to your current spot or loop.</p><p>Lyrics shows the cue times. Tap a line to play from it or use its loop button to repeat it. An underline follows measured words where available. “Approx.” means the timing or words need review. Some text is available only with a matching local study or a lyrics file. No imported text is included in a share link.</p><p>Source shows the estimated recording offset from A440. Tuned guide applies the opposite correction. It does not retune the linked video or the recording.</p><p>Pair the matching audio or full exported HTML to listen privately on this device. A paired file stays in this tab. A matching study can also restore its captions and alternate tracks. Reloading clears a paired file. To keep a private recording pack across visits, open My audio. Stored audio is local to your browser, never included in a shared link.</p><p id="credits"></p></details>
+<details id="about"><summary>How to use this study</summary><p>Play recording uses your imported copy first, otherwise the matching YouTube performance. The round play button follows the selected sound. Pitch guide is synthesized. Gold follows the main pitch; mint shows a possible second pitch. Gaps mean no clear reading. Sa is a movable reference, not a raag label. The left columns pair sargam with Western notes and octaves. Changing Sa only relabels the sargam.</p><p><strong>Harmonium</strong> opens a playable Achi Sur keyboard. Tap several keys together or slide. Blue shows estimated lead, lilac the supporting notes played together and green a possible drone. Dotted outlines need extra review. Backing estimates can include other instruments, vocal bleed or wrong octaves. They are not isolated recordings. Melody keys simplify the sung pitch to the nearest playable notes. Use Play keys to listen alone, or Layer keys to hear them with the chosen recording or guide. MIDI exports the selected parts for the full study with source tuning as pitch bends (±2 semitones). <a href="https://0ddlab.github.io/achi-sur/" target="_blank" rel="noopener">Full Achi Sur ↗</a> · <a href="reed/notices.txt" target="_blank" rel="noopener">Sample and runtime credits</a></p><p>Use headphones, tap Sing along and allow mic access. Play the guide or a recording and match the gold line. Pink shows your voice; the gap in cents follows the moving melody. Positive means sharp. No target is scored in a rest. Pause to review. Settings lets you sing an octave above or below, compensate for input delay or clear your trace. Tap Mic off or leave the tab to release your input. Your voice is analyzed on this device only; no mic recording is made.</p><p>Choose a phrase to repeat it. Or tap A–B at the start, B at the end and the lit loop button to clear. Tap the pitch chart to seek. The share button can link to your current spot or loop.</p><p>Lyrics shows the cue times. Tap a line to play from it or use its loop button to repeat it. An underline follows measured words where available. “Approx.” means the timing or words need review. Some text is available only with a matching local study or a lyrics file. No imported text is included in a share link.</p><p>Source shows the estimated recording offset from A440. Tuned guide applies the opposite correction. It does not retune the linked video or the recording.</p><p>Pair the matching audio or full exported HTML to listen privately on this device. A paired file stays in this tab. A matching study can also restore its captions and alternate tracks. Reloading clears a paired file. To keep a private recording pack across visits, open My audio. Stored audio is local to your browser, never included in a shared link.</p><p id="credits"></p></details>
 </section>
 <section id="practice" aria-label="Practice phrases"><div class="tabs"><button id="exercises" aria-pressed="true">Phrases</button><button id="lyrics" aria-pressed="false">Lyrics</button><button id="index" aria-pressed="false">Sections</button></div><div id="lyricTools" hidden><p id="lyricStatus"></p><div class="lyricActions"><input type="search" id="findLine" aria-label="Find a lyric" placeholder="Find a line"><button id="importText">My lyrics</button></div><div id="textSources"></div></div><div id="items"></div></section></div></div></main>
 <footer class="wrap"><span>Sur Study &nbsp; / &nbsp; Practice library</span><button id="info">About &amp; offline use</button></footer>
@@ -62,10 +86,10 @@ function get(k,f){try{return JSON.parse(localStorage.getItem('sur:'+k))??f}catch
 function set(k,v){try{localStorage.setItem('sur:'+k,JSON.stringify(v))}catch{notice('Storage unavailable on this device.')}}
 let timer;function notice(s){txt('notice',s);clearTimeout(timer);timer=setTimeout(()=>txt('notice',''),2700)}
 const fav=new Set(get('saved',[]));let savedOnly=false,D=null,loop=null,mark=null,t=0,speed=1,sa=0,mode='guide',active=false,sections=false;
-const url=new URL(location.href),params=url.searchParams,slug=params.get('s');function link(id,time=null,repeat=null){const u=new URL('./',url);if(id)u.searchParams.set('s',id);if(time!=null)u.searchParams.set('t',+time.toFixed(3));if(repeat)u.searchParams.set('end',+repeat[1].toFixed(3));return u.href}
+const url=new URL(location.href),params=url.searchParams,slug=params.get('s');function link(id,time=null,repeat=null){const u=new URL('./',url);if(id)u.searchParams.set('s',id);if(time!=null)u.searchParams.set('t',+time.toFixed(3));if(repeat)u.searchParams.set('end',+repeat[1].toFixed(3));if(D&&id===D.id)reed.share(u);return u.href}
 function saveBtn(btn,m){btn.className='save';btn.innerHTML=icon('save');btn.setAttribute('aria-label','Save '+m.title);press(btn,fav.has(m.id));btn.onclick=()=>{if(fav.has(m.id))fav.delete(m.id);else fav.add(m.id);set('saved',[...fav]);if(D)press(btn,fav.has(m.id));else library();notice(fav.has(m.id)?'Saved on this device':'Removed from saved')}}
 const norm=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('♭','b').replace(/[^a-z0-9\u0600-\u06ff\u0900-\u097F]+/g,' ').trim();
-function library(){const q=norm($('query').value),home=!q&&!savedOnly;show('hero',home);saveBtn($('hsave'),catalog[0]);$('list').replaceChildren();let count=0;
+function library(){const q=norm($('query').value),home=!q&&!savedOnly;show('hero',home);show('keyInvite',home);saveBtn($('hsave'),catalog[0]);$('list').replaceChildren();let count=0;
 for(const m of catalog){const terms=norm([m.title,m.artist,m.detail,m.by,m.kind,m.artist?.includes('Nusrat')?'NFAK':'','Sa',noteNames[m.sa]||''].join(' '));if((savedOnly&&!fav.has(m.id))||!q.split(' ').every(k=>terms.includes(k)))continue;count++;if(home&&m.id==='haq-ali-ali')continue;
  const card=node('article',null,'card'),a=node('a'),pic=node('img'),body=node('div'),meta=node('div',null,'meta'),star=node('button');a.href=link(m.id);pic.alt='';pic.src=`assets/${m.cover}.webp`;saveBtn(star,m);
  for(const s of [clock(Math.round(m.duration)),m.sa==null?'':`Sa ${noteNames[m.sa]}`,`${m.count} ${m.count===1?'phrase':'phrases'}`].filter(Boolean)){if(meta.childNodes.length)meta.append(node('em'));meta.append(node('span',s))}
@@ -115,11 +139,11 @@ function renderPCM(){if(rendered===mode&&audio.src===blobURL)return;
 function current(){if(!active)return t;if(silent&&guide())return startAt+(performance.now()-visualTime)*speed/1000;if(fileMode()||fallback&&guide())return audio.currentTime-fileOffset;if(mode==='video')return ytReady?fromVideo(yt.getCurrentTime()):t;return startAt+Math.max(0,ctx.currentTime-anchor)*speed}
 function controls(){recordButton();const b=$('play');b.innerHTML=icon(active?'pause':'play');b.setAttribute('aria-label',active?'Pause':'Play');press($('loop'),!!loop||mark!==null);txt('loop',loop?'Loop ×':mark!==null?'B':'A–B');$('loop').setAttribute('aria-label',loop?'Clear loop':mark!==null?'Set loop end':'Set loop start');show('loopbar',!!loop||mark!==null);txt('loopbar',loop?`${clock(loop[0])} – ${clock(loop[1])}  ·  ${loop[2]||'Custom loop'}`:mark!==null?'Start at '+clock(mark)+' · tap B to set the end':'')}
 function progress(){if(D)set('last',{id:D.id,t})}
-function stop(keepVideo=false){seq++;if(active)t=clamp(current(),0,D.duration);active=false;clearInterval(heartbeat);killVoices();audio.pause();if(ytReady&&mode==='video'&&!keepVideo)yt.pauseVideo();controls();progress();paint()}
-function tick(){if(!active)return;const x=current();if(x>=(loop?loop[1]:D.duration)-.001){if(loop){if(mode==='video'){if(performance.now()>videoSeekUntil){yt.seekTo(toVideo(loop[0]),true);videoSeekUntil=performance.now()+550}t=loop[0];wipeVoice()}else seek(loop[0])}else{stop();t=D.duration;paint()}return}t=clamp(x,0,D.duration);schedule()}
-function running(){mic.from=t;active=true;clearInterval(heartbeat);heartbeat=setInterval(tick,20);controls()}
+function stop(keepVideo=false){seq++;if(active)t=clamp(current(),0,D.duration);active=false;clearInterval(heartbeat);reed.silence();killVoices();audio.pause();if(ytReady&&mode==='video'&&!keepVideo)yt.pauseVideo();controls();progress();paint()}
+function tick(){if(!active)return;const x=current();if(x>=(loop?loop[1]:D.duration)-.001){if(loop){if(mode==='video'){if(performance.now()>videoSeekUntil){yt.seekTo(toVideo(loop[0]),true);videoSeekUntil=performance.now()+550}t=loop[0];wipeVoice()}else seek(loop[0])}else{stop();t=D.duration;paint()}return}t=clamp(x,0,D.duration);schedule();reed.tick()}
+function running(){mic.from=t;active=true;reed.tick();clearInterval(heartbeat);heartbeat=setInterval(tick,20);controls()}
 async function play(){if(active)return;if(t>=D.duration-.01)t=0;if(loop&&(t<loop[0]||t>=loop[1]))t=loop[0];const key=++seq;
- try{if(silent&&guide()){silentStart();return}if(mode==='video'){if(!ytReady){notice('Wait for the video or use the pitch guide.');return}playVideoHere();return}
+ try{if(mode==='reed'){await reed.ready();if(key!==seq)return;anchor=ctx.currentTime;startAt=t;running();return}if(silent&&guide()){silentStart();return}if(mode==='video'){if(!ytReady){notice('Wait for the video or use the pitch guide.');return}playVideoHere();return}
  if(fileMode()||fallback&&guide()){if(guide())renderPCM();audio.currentTime=t+fileOffset;audio.playbackRate=speed;await audio.play();if(key!==seq)return}
  else{ctx??=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state!=='running')await ctx.resume();if(key!==seq)return;makeVoices()}running()
  }catch(e){if(key===seq&&fallback&&guide()&&e.name==='NotSupportedError'){silentStart();return}console.warn('Playback unavailable',e.name);if(key===seq){stop();notice('Cannot play this source. Try the pitch guide.')}}}
@@ -142,9 +166,9 @@ let videoSeekUntil=0,videoPending=false,videoTimer=0,videoTimeout=0,externalOnly
 const fileMode=()=>mode==='file'||mode==='device'||mode.includes(':');
 function mainRecording(){return localFile? (tracks['o:0']!=null?'o:0':'file'):storedTrack?'device':D.video?'video':''}
 function recordButton(){if(!D)return;const dest=mainRecording(),on=active&&(mode==='video'||fileMode());show('recordbar',!!dest);if(!dest)return;const b=$('listen');press(b,on);b.querySelector('svg').outerHTML=icon(on?'pause':'play');const viaLink=externalOnly&&dest==='video'&&mode!=='video';txt('listenLabel',on?'Pause recording':viaLink?'Open YouTube':'Play recording');b.title=dest==='video'?'Listen with YouTube':'Listen from this device';b.disabled=$('play').disabled&&fileMode()}
-function soundHint(){txt('how',mode==='video'?'YouTube · the graph follows the video. Use the video controls for speed.':mode==='device'?'Local recording selected. Switch to Pitch guide to hear the measured melody.':fileMode()?'Paired on this device for this visit.':D.video?'The round button plays the pitch guide. '+(mainRecording()!=='video'?'Play recording uses your local file.':externalOnly?'Use the YouTube link to hear the performance.':'Play recording uses YouTube.'):'This warm-up plays a synthesized melody.');recordButton()}
+function soundHint(){txt('how',mode==='reed'?'Achi Sur plays the highlighted keys. Choose Play recording to compare.':mode==='video'?'YouTube · the graph follows the video. Use the video controls for speed.':mode==='device'?'Local recording selected. Switch to Pitch guide to hear the measured melody.':fileMode()?'Paired on this device for this visit.':D.video?'The round button plays the pitch guide. '+(mainRecording()!=='video'?'Play recording uses your local file.':externalOnly?'Use the YouTube link to hear the performance.':'Play recording uses YouTube.'):'This warm-up plays a synthesized melody.');recordButton()}
 function selectSound(k,start=false){$('source').value=k;return newSource(start)}
-async function newSource(start=false){stop();sourceSeq++;$('play').disabled=false;txt('paired','');mode=$('source').value;wipeVoice();videoPending=false;clearTimeout(videoTimer);show('video',mode==='video');show('videoMsg',false);$('rate').disabled=mode==='video';items();paint();controls();soundHint();
+async function newSource(start=false){stop();sourceSeq++;$('play').disabled=false;txt('paired','');mode=$('source').value;reed.source();wipeVoice();videoPending=false;clearTimeout(videoTimer);show('video',mode==='video');show('videoMsg',false);$('rate').disabled=mode==='video';items();paint();controls();soundHint();
  if(mode==='video'){speed=1;$('rate').value='1';openVideo(start);return}
  if(fileMode()){const key=mode;await loadTrack(key);recordButton();if($('source').value!==key||mode!==key||$('play').disabled)return}
  if(start===true)play()
@@ -431,6 +455,192 @@ async function lyricManager(){
 $('myLyrics').onclick=$('importText').onclick=lyricManager;
 window.addEventListener('pageshow',e=>{if(e.persisted&&D)loadWords()});
 
+// Reed timelines use lesson-relative centiseconds. No source audio enters this module.
+const reed=(()=>{
+ const files={"keys-fab58056442e.mp3": "fab58056442e", "reeds.wasm": "48696c565218", "voice.js": "a59a6cf4fa47", "instrument.json": "3b6e43101973", "notices.txt": "1034834f8bc1", "haq-ali-ali.json": "9a9c0df880d0", "shikwa.json": "705532b69cc0", "teri-soorat.json": "ed26f2ff73e5", "sun-charkhe.json": "0433994f0e84", "phiroon.json": "3b894c602eec", "das-main.json": "97a6e328d2af", "return-to-sa.json": "0f42ed49a207"},pathFor=name=>'reed/'+name+'?v='+files[name];
+ const names=['Lead','Support','Drone'],colors=['#8bd5ff','#ceb4ff','#aff0a9'];
+ const button=$('harmonium'),bed=$('piano'),set=$('keySet'),solo=$('soloKeys');
+ const roles=new Set([0,1,2]),manual=new Map(),down=new Map(),auto=new Map(),buttons=new Map();
+ let enabled=false,data=null,rows=[],ends=[],firstKey=48,layer=false,cache='',busy=false,selection='backing',meta;
+ let instrument,pending,installed=false,volume,prevCent=null,former='guide',bias=0;
+ const exercise=()=>data?.kind==='exercise',backing=()=>selection==='backing'&&!exercise();
+ const msg=s=>txt('keyStatus',s),sw=n=>syllables[(n-sa+120)%12],cent=()=>tuned()?0:gridAt(t);
+ const jsonFile=async file=>{const r=await fetch(pathFor(file));if(!r.ok)throw Error('missing '+file);return r.json()};
+// An independent reference in the guard band aligns gapless and padded MP3 decoders.
+const sync=Float32Array.from({length:1024},(_,i)=>.27*Math.sin(2*Math.PI*(.04*i+.000085*i*i))*Math.sin(Math.PI*i/1024)**2);
+function locate(x){let max=0,best=-1;for(let off=0;off<5600;off++){if(Math.abs(x[off+512])<.04&&Math.abs(x[off+513])<.04)continue;let dot=0;for(let i=0;i<1024;i+=2)dot+=sync[i]*x[i+off];if(dot>max){max=dot;best=off}}if(max<4)throw Error('MP3 alignment');return best}
+let decoder,bank;
+async function decode(i){const p=bank.parts[i];let raw;
+ {const res=await fetch(pathFor(p.name));if(!res.ok)throw Error('HTTP '+res.status);raw=await res.arrayBuffer()}
+ if(raw.byteLength!==p.size)throw Error('incomplete bank');
+ const audio=await decoder.decodeAudioData(raw);if(audio.sampleRate!==48000||audio.numberOfChannels!==2)throw Error('decoder format');
+ const l=audio.getChannelData(0),r=audio.getChannelData(1),anchor=locate(l);
+ const parts=[];
+ for(const [j,off,start,n] of p.regions){const a=off+anchor;if(a+n>l.length)throw Error('short sample');
+   const pcm=new Int16Array(n*2);for(let t=0;t<n;t++){pcm[t*2]=Math.min(32767,Math.max(-32768,Math.round(l[a+t]*32768)));pcm[t*2+1]=Math.min(32767,Math.max(-32768,Math.round(r[a+t]*32768)))}
+   parts.push([j,start,pcm]);
+ }
+ return parts;
+}
+
+ // Same short-loop samples if WebAssembly or AudioWorklets are unavailable.
+ function sampler(parts){
+  const clips=new Map(),playing=new Map();let detune=0;
+  for(const [j,,pcm] of parts){const [n,kind,,,,,lo,hi]=bank.rows[j];if(kind)continue;
+   const buf=ctx.createBuffer(2,pcm.length/2,48000);
+   for(let c=0;c<2;c++){const x=buf.getChannelData(c);for(let i=0;i<x.length;i++)x[i]=pcm[2*i+c]/32768}
+   clips.set(n,{buf,lo,hi});
+  }
+  return {kind:'Achi Sur · sample mode',tune(c){detune=c;for(const {s} of playing.values())s.playbackRate.value=2**(c/1200)},key(n,ch,on){
+   const token=n+128*ch,now=ctx.currentTime,old=playing.get(token);
+   if(old){old.a.gain.setTargetAtTime(0,now,.018);old.s.stop(now+.11);playing.delete(token)}
+   if(!on||!clips.has(n))return;
+   const {buf,lo,hi}=clips.get(n),s=ctx.createBufferSource(),a=ctx.createGain();
+   s.buffer=buf;s.loop=true;s.loopStart=lo/48000;s.loopEnd=hi/48000;s.playbackRate.value=2**(detune/1200);
+   a.gain.value=.38;s.connect(a).connect(volume);s.start();playing.set(token,{a,s});
+  }};
+ }
+ async function bind(parts){
+  if(!window.AudioWorkletNode||!ctx.audioWorklet||!window.WebAssembly)throw Error('no worklet');
+  const binary=await (await fetch(pathFor('reeds.wasm'))).arrayBuffer();
+  const mod=await WebAssembly.compile(binary);
+  if(!installed){await ctx.audioWorklet.addModule(pathFor('voice.js'));installed=true}
+  const make=wasm=>new AudioWorkletNode(ctx,'achi-reeds',{numberOfInputs:0,numberOfOutputs:1,outputChannelCount:[2],processorOptions:{wasm,rows:bank.rows,bias}});
+  let proc;try{proc=make(mod)}catch(e){if(e.name!=='DataCloneError')throw e;proc=make(binary)}
+  const send=d=>proc.port.postMessage(d);
+  try{await new Promise((ok,fail)=>{
+   const timer=setTimeout(()=>fail(Error('bank timeout')),4500);
+   proc.onprocessorerror=()=>{clearTimeout(timer);fail(Error('engine init'))};
+   proc.port.onmessage=e=>{if(e.data==='bound'){clearTimeout(timer);ok()}};
+   proc.connect(volume);
+   for(const [j,,pcm] of parts)send({pcm,offset:bank.rows[j][2]*2,extend:-1});send({ready:1});
+  })}catch(err){proc.disconnect();proc.port.close();throw err}
+  proc.onprocessorerror=()=>{silence();release();instrument=null;pending=null;prevCent=null;proc.disconnect();if(mode==='reed')stop();msg('Instrument stopped. Tap Play keys to retry.')};
+  return {kind:'Achi Sur',key:(n,ch,on)=>send({key:[n,ch,+on]}),tune:c=>send({set:[1,clamp(.5+(c-bias)/100,0,1)]})};
+ }
+ async function boot(){
+  msg('Opening Achi Sur…');bank=await jsonFile('instrument.json');
+  decoder=new (window.OfflineAudioContext||window.webkitOfflineAudioContext)(2,128,48000);
+  const parts=await decode(0);decoder=null;
+  if(!volume){volume=ctx.createGain();volume.connect(ctx.destination)}
+  try{instrument=await bind(parts)}catch(err){console.warn('Using direct sample playback:',err.message);instrument=sampler(parts)}
+  $('reedPanel').dataset.engine=instrument.kind;prevCent=null;msg('Tap or slide to play · '+instrument.kind);tune();syncManual();tick();
+ }
+ async function ready(){
+  if(fallback)throw Error('no audio');ctx??=new (window.AudioContext||window.webkitAudioContext)({latencyHint:'interactive'});
+  if(ctx.state!=='running')await ctx.resume();
+  if(instrument)return;
+  pending??=boot().catch(e=>{pending=null;msg('Could not load the instrument. Reconnect and tap a key to retry.');throw e});await pending;
+ }
+ function tune(){if(!instrument)return;const c=cent();if(c!==prevCent){instrument.tune(c);prevCent=c}const gain=layer&&mode!=='reed'?.84:1.55;if(volume.gain.value!==gain)volume.gain.value=gain}
+ function syncManual(){
+  const held=new Set(manual.values());for(const [n,b] of buttons)b.classList.toggle('mine',held.has(n));
+  if(!instrument)return;tune();
+  for(const n of down.keys())if(!held.has(n)){instrument.key(n,16,false);down.delete(n)}
+  for(const n of held)if(!down.has(n)){instrument.key(n,16,true);down.set(n,true)}
+ }
+ function pressNote(id,n){if(!enabled)return;if(n==null)manual.delete(id);else{manual.set(id,n);if(!instrument||ctx.state!=='running')ready().catch(()=>{})}syncManual()}
+ function release(){manual.clear();syncManual()}
+ function silence(){for(const n of auto.keys())instrument?.key(n,0,false);auto.clear()}
+ // Prefix-max end times retain long held notes as we scroll or seek through many short notes.
+ function visible(a,b){let l=0,r=ends.length;while(l<r){const m=(l+r)>>1;if(ends[m]<=a)l=m+1;else r=m}
+  const out=[];for(let i=l;i<rows.length&&rows[i][0]<=b;i++)if(rows[i][1]>a)out.push(rows[i]);return out}
+ function tick(){if(!enabled||!instrument)return;tune();if(!active||mode!=='reed'&&!layer){silence();return}
+  const x=t*100+1e-6,now=new Map(visible(x,x).map(z=>[z[2],z]));
+  for(const [n,z] of auto)if(now.get(n)!==z){instrument.key(n,0,false);auto.delete(n)}
+  for(const [n,z] of now)if(!auto.has(n)){instrument.key(n,0,true);auto.set(n,z)}
+ }
+ function range(low,high){if(enabled)for(const z of rows){low=Math.min(low,z[2]-1);high=Math.max(high,z[2]+1)}return [low,high]}
+ function draw(left,span,X,Y){
+  if(!enabled)return;const x=t*100+1e-6,live=[],height=clamp((Y(0)-Y(1))*.83,3.5,10);
+  for(const z of visible(left*100,(left+span)*100)){
+   const [a,b,n,r,warn]=z,u=X(a/100),v=Y(n)-height/2,width=Math.max(1,X(b/100)-u-.6),on=a<=x&&b>x;
+   if(on)live.push(z);g.fillStyle=colors[r]+(on?'e6':warn?'59':'9a');g.fillRect(u,v,width,height);
+   if(warn){g.setLineDash([2,2]);g.lineWidth=1;g.strokeStyle=colors[r];g.strokeRect(u,v,width,height);g.setLineDash([])}
+  }
+  const gap=backing()&&data.gaps.some(([a,b])=>a<=x&&x<b),s=[live,sa,gap,mode,active,firstKey].join('/');if(s===cache)return;cache=s;
+  txt('soloKeys',active&&mode==='reed'?'Pause keys':'Play keys');press(solo,active&&mode==='reed');
+  txt('keyHelp',gap?'Backing too uncertain here. Try Melody keys or Next note.':exercise()?'Written exercise · each block is one key.':!backing()?'Vocal melody rounded to playable keys, not the backing.':'Estimated backing · other instruments may appear. Dotted = less certain.');
+  $('keyHelp').classList.toggle('gap',gap);const info=$('keyReadout');info.replaceChildren();
+  for(const b of buttons.values())b.classList.remove('target');
+  for(const [,,n,r,warn] of live){const b=buttons.get(n),el=node('span',western(n)+' · '+sw(n)+(warn?' ?':''));el.style.color=colors[r];info.append(el);
+   if(b){b.classList.add('target');b.style.setProperty('--lit',colors[r])}else el.append(n<firstKey?' ↓':' ↑')}
+  if(!live.length){const next=rows.find(z=>z[0]>x);info.textContent=gap?'No estimate':next?'Next · '+western(next[2])+' at '+clock(next[0]/100):'—'}
+ }
+ function keyboard(){release();bed.replaceChildren();buttons.clear();cache='';
+  const end=Math.min(74,firstKey+26),black=n=>[1,3,6,8,10].includes(n%12);let total=0,i=0;
+  for(let n=firstKey;n<=end;n++)if(!black(n))total++;
+  for(let n=firstKey;n<=end;n++){
+   const b=node('button',black(n)?'':noteNames[n%12]+(n%12?'':Math.floor(n/12)-1),black(n)?'black':'white');
+   b.setAttribute('aria-label','Play '+western(n));b.dataset.note=n;b.style.width=(black(n)?.68:1)*100/total+'%';b.style.left=(i-(black(n)?.34:0))*100/total+'%';if(!black(n))i++;
+   b.onkeydown=e=>{if(['Space','Enter'].includes(e.code)){e.preventDefault();if(!e.repeat)pressNote(e.code,n)}};
+   b.onkeyup=e=>pressNote(e.code,null);b.onblur=()=>{for(const code of ['Space','Enter'])pressNote(code,null)};
+   b.onclick=e=>{if(!e.detail&&e.isTrusted&&!manual.size){const id=Symbol();pressNote(id,n);setTimeout(()=>pressNote(id,null),250)}};
+   buttons.set(n,b);bed.append(b);
+  }
+  $('lowerKeys').disabled=firstKey===36;$('higherKeys').disabled=firstKey===60;
+ }
+ function touch(e){const n=document.elementFromPoint(e.clientX,e.clientY)?.closest('#piano button')?.dataset.note;pressNote(e.pointerId,n==null?null:+n)}
+ bed.onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();bed.setPointerCapture(e.pointerId);touch(e)};
+ bed.onpointermove=e=>{if(bed.hasPointerCapture(e.pointerId))touch(e)};
+ bed.onlostpointercapture=bed.onpointerup=bed.onpointercancel=e=>pressNote(e.pointerId,null);bed.oncontextmenu=e=>e.preventDefault();
+ $('lowerKeys').onclick=$('higherKeys').onclick=e=>{firstKey=clamp(firstKey+(e.currentTarget.id==='lowerKeys'?-12:12),36,60);keyboard();paint()};
+ window.addEventListener('blur',release);window.addEventListener('pagehide',release);document.addEventListener('visibilitychange',()=>{if(document.hidden)release()});
+ function rebuild(){silence();cache='';const present=names.map((_,i)=>data.notes.some(z=>z[3]===i));
+  if(!present.some((yes,i)=>yes&&roles.has(i)))roles.add(present.indexOf(true));
+  rows=backing()?data.notes.filter(z=>roles.has(z[3])):data.keys;
+  let last=0;ends=rows.map(z=>last=Math.max(last,z[1]));
+  const group=$('keyRoles');group.replaceChildren();show('keyRoles',backing());
+  if(backing())names.forEach((name,i)=>{if(!present[i])return;const b=node('button',name);b.style.setProperty('--lit',colors[i]);press(b,roles.has(i));b.title='Toggle '+name.toLowerCase()+' notes';b.onclick=()=>{
+   if(roles.has(i)){if(!present.some((v,j)=>v&&j!==i&&roles.has(j))){notice('Leave one part on, or pause the keys.');return}roles.delete(i)}else roles.add(i);rebuild();group.querySelectorAll('button')[present.slice(0,i).filter(Boolean).length]?.focus({preventScroll:true})};group.append(b)});
+  scale();tick();paint();
+ }
+ function currentKey(){if(!enabled||mode!=='reed')return null;const x=t*100+1e-6,held=visible(x,x);return (held.find(z=>!z[3])||held[0])?.[2]}
+ function source(){if(!enabled)return;tune();if(mode!=='reed')former=mode;show('mixKeys',mode!=='reed');cache=''}
+ function share(u){if(!enabled)return;u.searchParams.set('keys',selection);if(backing()&&roles.size<3)u.searchParams.set('parts',[...roles].sort().join(''))}
+ function close(){enabled=false;silence();release();show('reedPanel',false);press(button,false);button.setAttribute('aria-expanded','false');
+  layer=false;press($('mixKeys'),false);scale();if(mode==='reed')selectSound([...$('source').options].some(o=>o.value===former)?former:'guide');$('source').querySelector('option[value=reed]')?.remove();paint()}
+ async function open(shared=false){if(busy||enabled)return;busy=true;button.setAttribute('aria-busy','true');
+  if(!shared&&!fallback)ready().catch(()=>{});
+  try{data??=await jsonFile(meta.id+'.json');if(data.id!==D.id||data.rev!==meta.rev||!data.notes.length||!data.keys.length)throw Error('stale notes');
+   enabled=true;show('reedPanel',true);press(button,true);button.setAttribute('aria-expanded','true');
+   if(shared&&/^[012]{1,3}$/.test(params.get('parts')||'')){roles.clear();for(const c of params.get('parts'))roles.add(+c)}
+   if(shared&&params.get('keys')==='melody'&&!exercise())selection='melody';set.value=selection;
+   if(exercise()){set.options[0].text='Exercise keys';set.disabled=true}
+   if(!fallback)$('source').add(new Option('Harmonium · Achi Sur','reed'));else{solo.disabled=$('mixKeys').disabled=true;msg('Visual practice only. Open in Safari or Chrome for sound.')}
+   keyboard();source();rebuild();
+   if(shared&&!active){if(!params.has('t')&&!loop)t=Math.max(0,rows[0][0]/100-.1);if(!fallback)selectSound('reed');else paint()}
+  }catch(e){data=null;if(enabled)close();notice('Could not open harmonium. Reconnect and try again.');console.warn(e)}finally{busy=false;button.removeAttribute('aria-busy')}
+ }
+ function init(m){meta=m;bias=Math.min(0,...D.grid.map(x=>x[1]+50));button.onclick=()=>enabled?close():open();if(params.has('keys'))open(true)}
+ set.onchange=()=>{selection=set.value;rebuild()};
+ solo.onclick=()=>{if(mode==='reed'){toggle()}else selectSound('reed',true)};
+ $('mixKeys').onclick=()=>{layer=!layer;press($('mixKeys'),layer);if(layer)ready().then(tick).catch(()=>{layer=false;press($('mixKeys'),false)});else silence()};
+ $('nextKey').onclick=()=>{const n=rows.find(z=>z[0]>t*100+1);if(n)seek(n[0]/100);else notice('No more notes in this part.')};
+
+ // Type 1, 500 ticks/quarter at 120 bpm = 1 ms per tick. One channel per part.
+ function midi(){
+  const int=(v,n)=>Array.from({length:n},(_,i)=>v>>>(8*(n-1-i))&255),str=s=>Array.from(s,c=>c.charCodeAt(0));
+  function vl(v){const b=[v&127];while(v>>=7)b.unshift((v&127)|128);return b}
+  function track(name,events){const bytes=[0,255,3,...vl(name.length),...str(name)];let time=0;
+   for(const [at,rank,...event] of events.sort((a,b)=>a[0]-b[0]||a[1]-b[1])){bytes.push(...vl(at-time),...event);time=at}
+   bytes.push(0,255,47,0);return new Uint8Array([...str('MTrk'),...int(bytes.length,4),...bytes])}
+  const chunks=[track('Sur Study',[[0,0,255,81,3,7,161,32]])];
+  for(let ch=0;ch<3;ch++){
+   const notes=rows.filter(z=>z[3]===ch);if(!notes.length)continue;
+   const events=[[0,0,192+ch,20]];
+   for(const [cc,v] of [[101,0],[100,0],[6,2],[38,0],[101,127],[100,127]])events.push([0,0,176+ch,cc,v]);
+   for(const [at,c] of D.grid){const bend=clamp(Math.round(8192+8192*c/200),0,16383);events.push([Math.round(at*1000),2,224+ch,bend&127,bend>>7])}
+   for(const [a,b,n] of notes){events.push([a*10,3,144+ch,n,ch===0?94:70],[b*10,1,128+ch,n,0])}
+   chunks.push(track(exercise()?'Exercise':backing()?'Estimated '+names[ch]:'Melody keys',events));
+  }
+  const header=new Uint8Array([...str('MThd'),0,0,0,6,0,1,...int(chunks.length,2),...int(500,2)]);
+  const a=node('a');a.download=D.id+'-'+(exercise()?'exercise':backing()?'estimate':'melody')+'.mid';a.href=URL.createObjectURL(new Blob([header,...chunks],{type:'audio/midi'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+ }
+ $('midiKeys').onclick=midi;
+ return {init,source,tick,range,draw,silence,ready,share,currentKey};
+})();
+
 const axisWidth=75,western=k=>noteNames[(k+120)%12]+(Math.floor(k/12)-1);
 // Keep two matching columns on every visible grid line. The label selection is
 // stable while singing; prioritize tonic/fifth pairs before filling smaller gaps.
@@ -449,14 +659,15 @@ function drawAxis(w,h,Y,sw,line){
  line(31,1,31,h-1,'#d0eee220');line(axisWidth-1,0,axisWidth-1,h,'#d0eee226');
 }
 const graph=$('graph'),g=graph.getContext('2d');let low,high,frame=-1;
-function scale(){const data=D.p.filter(Boolean).sort((a,b)=>a-b),lo=data[Math.floor(.01*data.length)]/100,hi=data[Math.floor(.99*data.length)]/100;low=Math.floor(lo)-3;high=Math.ceil(hi)+3;while(high-low<15){high++;low--}}
+function scale(){const data=D.p.filter(Boolean).sort((a,b)=>a-b),lo=data[Math.floor(.01*data.length)]/100,hi=data[Math.floor(.99*data.length)]/100;low=Math.floor(lo)-3;high=Math.ceil(hi)+3;[low,high]=reed.range(low,high);while(high-low<15){high++;low--}}
 function paint(){if(!D)return;const w=graph.clientWidth,h=graph.clientHeight;if(!w||!h)return;const dpi=Math.min(2,devicePixelRatio||1);if(graph.width!==Math.round(w*dpi)||graph.height!==Math.round(h*dpi)){graph.width=Math.round(w*dpi);graph.height=Math.round(h*dpi)}g.setTransform(dpi,0,0,dpi,0,0);g.clearRect(0,0,w,h);
  const span=+$('zoom').value,left=t-span*.35,unit=(w-axisWidth)/span,X=x=>axisWidth+(x-left)*unit,Y=m=>8+(high-m)*(h-16)/(high-low),ref=gridAt(t),sw=k=>syllables[(k-sa+120)%12];
  function line(a,b,c,d,color,weight=1){g.strokeStyle=color;g.lineWidth=weight;g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke()}
  drawAxis(w,h,Y,sw,line);
  g.save();g.beginPath();g.rect(axisWidth,0,w-axisWidth,h);g.clip();for(let x=Math.ceil(left);x<left+span;x++)if(x>=0&&x<=D.duration)line(X(x),3,X(x),h-3,'#c1ece115');if(loop){g.fillStyle='#f0c77b12';g.fillRect(X(loop[0]),0,(loop[1]-loop[0])*unit,h);for(const x of loop.slice(0,2))line(X(x),0,X(x),h,'#f0c77b77')}
+ reed.draw(left,span,X,Y);
  for(const [lane,color,thick] of [[D.s,'#7dd8c3',1.8],[D.p,'#ffd18a',2.65]]){if(!lane?.length)continue;let prev=0;g.lineWidth=thick;g.strokeStyle=color;g.lineJoin=g.lineCap='round';g.beginPath();for(let i=Math.max(0,Math.floor(left*100));i<Math.min(lane.length,(left+span)*100+2);i++){let v=lane[i];if(v){const x=X(i/100),y=Y((v-gridAt(i/100))/100);if(!prev||Math.abs(prev-v)>400)g.moveTo(x,y);else g.lineTo(x,y)}prev=v}g.stroke()}
- line(X(t),0,X(t),h,'#fff4ce99',1.3);const i=Math.min(D.p.length-1,Math.floor(t*100)),v=D.p[i];if(v){let k=Math.round((v-ref)/100);g.beginPath();g.arc(X(t),Y((v-ref)/100),5,0,2*Math.PI);g.fillStyle='#fff8dc';g.fill();txt('swara',sw(k));txt('note',western(k)+' · '+hz(v-(tuned()?ref:0)).toFixed(1)+' Hz')}else{txt('swara','—');txt('note','Rest / unclear')}drawVoice(X,Y,h);g.restore();
+ line(X(t),0,X(t),h,'#fff4ce99',1.3);const i=Math.min(D.p.length-1,Math.floor(t*100)),v=D.p[i],key=!mic.live&&reed.currentKey();if(key){txt('swara',sw(key));txt('note',western(key)+' · keys')}else if(v&&mode!=='reed'||v&&mic.live){let k=Math.round((v-ref)/100);g.beginPath();g.arc(X(t),Y((v-ref)/100),5,0,2*Math.PI);g.fillStyle='#fff8dc';g.fill();txt('swara',sw(k));txt('note',western(k)+' · '+hz(v-(tuned()?ref:0)).toFixed(1)+' Hz')}else{txt('swara','—');txt('note','Rest / unclear')}drawVoice(X,Y,h);g.restore();
  txt('tuning',tuned()?'Tuned · '+signedCents(-ref):ref?'Source '+signedCents(ref):'Concert · 0¢');updateRecordingLink();txt('now',clock(t));$('scrub').value=t;renderWords(v);
 }
 function raf(){if(sampleVoice(performance.now())||active&&Math.floor(t*60)!==frame){frame=Math.floor(t*60);paint()}requestAnimationFrame(raf)}
@@ -470,7 +681,7 @@ async function init(){if(!slug){library();return}show('home',false);show('player
  const first=D.p.findIndex(Boolean)/100;t=params.has('t')?clamp(Number(params.get('t'))||0,0,D.duration):first>3?first-.22:0;const end=Number(params.get('end'));if(end>t+.1&&end<=D.duration+.001)loop=D.loops.find(l=>Math.abs(l[0]-t)<.002&&Math.abs(l[1]-end)<.002)||[t,end,'Shared loop'];
  $('source').add(new Option('Pitch guide','guide'));if(D.grid.some(k=>k[1]))$('source').add(new Option('Tuned guide','tuned'));if(D.video){$('source').add(new Option('Recording · YouTube','video'));show('watch',true)}
  txt('credits',[D.by?'Study by '+D.by+'.':'',D.offset?'The excerpt begins at '+clock(D.offset)+' in the source.':'',D.grid.some(a=>a[1])?'Tuned guide adjusts the measured contour to the concert grid. The default guide keeps the recorded pitch.':'',D.video?'Play recording loads YouTube when no file is paired. Playback may differ from the analyzed edition.':''].join(' '));if(D.id==='shikwa')$('credits').append(' The Classical Hind transfer matches this performance. Video timing is estimated from two waveform matches.');if(D.id==='das-main')$('credits').append(' The video is the source performance, not the Modern 01 remaster.');if(D.id==='teri-soorat'){const a=node('a','Text reference · The Khusrau Circle ↗');a.href='https://www.khusrau.com/main-sharaabi';a.target='_blank';a.rel='noopener noreferrer';$('credits').append(' ',a)}
- show('index',D.chapters.length>0);txt('exercises','Phrases · '+D.loops.length);txt('index','Sections · '+D.chapters.length);scale();items();controls();paint();soundHint();await Promise.all([deviceOption(true),loadWords()]);new ResizeObserver(paint).observe(graph);raf();setInterval(()=>{if(active)progress()},4000)
+ show('index',D.chapters.length>0);txt('exercises','Phrases · '+D.loops.length);txt('index','Sections · '+D.chapters.length);scale();items();controls();paint();soundHint();await Promise.all([deviceOption(true),loadWords()]);reed.init(m);new ResizeObserver(paint).observe(graph);raf();setInterval(()=>{if(active)progress()},4000)
  }catch(e){console.error(e);show('lesson',false);show('loading',true);txt('loading','Could not open this study. Reconnect and reload, or go back to the library.')}}
 init();if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='127.0.0.1'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>

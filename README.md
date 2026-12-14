@@ -8,6 +8,14 @@
 
 **My audio** imports a compatible recordings ZIP into this browser only; use the same menu to remove it. No audio travels with a link. Clearing browser storage removes recordings. **Pair file** attaches an individual matching audio or study HTML temporarily. Videos need internet; the synthesized pitch guide and imported pack work offline after caching.
 
+## Harmonium
+
+[Play the Shikwa opening](https://0ddlab.github.io/sur-study/?s=shikwa&t=49.28&end=50.65&keys=backing). Tap **Harmonium** in any study. Play keys listens to the selected parts alone. Tap or slide on the keyboard to play along, including chords. Layer keys plays along with the guide or recording; use headphones when singing. Share remembers your part selection. MIDI exports the selected parts across the study, not the audio. Use a ±2 semitone pitch bend range.
+
+**Backing estimate** uses screened polyphonic note candidates, not an isolated harmonium or a verified score. Blue = lead, lilac = simultaneous support, green = possible drone. Dotted notes are less certain. Other instruments, vocal leakage, missing notes and wrong octaves are possible. Unstable passages are left blank. **Melody keys** is a separate simplification of the vocal contour, not an estimate of the accompaniment. Return to Sa uses written exercise notes.
+
+The instrument is the short-loop edition of [Achi Sur](https://0ddlab.github.io/achi-sur/). Only its CC0 key bank, not the performances, is hosted here. [Credits and notices](reed/notices.txt).
+
 ## Sing along
 
 Wear headphones and tap **Sing along**. Allow mic access, then play a phrase. Gold is the target, pink is your pitch and mint is a possible second pitch from the study. Positive cents are sharp; the comparison follows the moving target. In Settings you can change comparison octave, input latency and room threshold. This does not transpose the music. The **source** value refers to estimated recording detune; **Tuned guide** applies the opposite shift. The app does not save or upload microphone audio. Use **Mic off** or leave the tab to release it.
