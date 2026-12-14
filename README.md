@@ -2,6 +2,8 @@
 
 [Open the practice library](https://0ddlab.github.io/sur-study/). Choose a study, press play or loop a phrase. The pitch guide runs on your device. The curves and reference notes are estimates, not a transcription guarantee.
 
+[Chadariya Jheeni Re Jheeni · Mukhtiyar Ali](https://0ddlab.github.io/sur-study/?s=chadariya) is a **practice draft**. Kabir’s verses are in performance order, with Roman and Devanagari text and short study glosses. [The Kabir Project recording](https://www.youtube.com/watch?v=7z9dM2E1Zl8) and its Hindi captions are the reference. Repeats and timing still need a listening pass.
+
 ## Listen
 
 **Play recording** uses a paired file, a local audio pack, or YouTube. The time link opens the relevant passage on YouTube. The round transport plays the selected sound. Sargam and octave-labelled Western notes run down the left of the graph.
