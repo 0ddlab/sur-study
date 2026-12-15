@@ -6,6 +6,13 @@
 
 [Other → Gospel](https://0ddlab.github.io/sur-study/?folder=other/gospel) opens with [Kim Burrell · Holy Ghost (Live)](https://0ddlab.github.io/sur-study/?s=holy-ghost), a **practice draft**. [Loop the descent at 3:47](https://0ddlab.github.io/sur-study/?s=holy-ghost&t=227.12&end=228.99). The listening prompts follow the live performance. Under Harmonium, **Practice part** is a simplified low line for rehearsal, not a transcription of the band. D is the reference for the vamp. Pair the matching offline study to add its recording and draft words on this device.
 
+### Nusrat Fateh Ali Khan · two full-length practice drafts
+
+- [Ankh Uthi Mohabbat Ne](https://0ddlab.github.io/sur-study/?s=ankh-uthi) · 19:30 · 26 loops. Compare the short call at 5:08 with [the full line at 7:21](https://0ddlab.github.io/sur-study/?s=ankh-uthi&t=440.67&end=456.16). Listen for the return to E♭.
+- [Naseeb Mera Jaga Diya](https://0ddlab.github.io/sur-study/?s=naseeb-mera-jaga-diya) · 18:18 · 31 loops. [Two ways to reach Pa at 13:28](https://0ddlab.github.io/sur-study/?s=naseeb-mera-jaga-diya&t=807.89&end=813.11): sing the short figure first, then slip in the extra Sa–ga before Pa.
+
+**Play recording** uses the matching OSA video when available. The public guides show sargam and listening prompts. To follow the draft words and meanings, import the matching sheet under **My lyrics** or use **Pair file** with the complete offline study. Files stay on your device. Word placement and pitch are estimates. Gaps in the backing part mark passages where the keys were too uncertain to show.
+
 ## Listen
 
 **Play recording** uses a paired file, a local audio pack, or YouTube. The time link opens the relevant passage on YouTube. The round transport plays the selected sound. Sargam and octave-labelled Western notes run down the left of the graph.
