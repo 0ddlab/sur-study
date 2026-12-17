@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-XVhRJlPceAa3avsp90JyxmACTRyBHURvV7yvpCmT+rk=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.khusrau.com/wp-json/wp/v2/posts/2366 https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf7ef"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-MaNYJyQKgfBdYu3rOQki+xGqIJc1tAyCAu4nc72Z/6I=' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://www.khusrau.com/wp-json/wp/v2/posts/2366 https://www.youtube.com https://www.youtube-nocookie.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Sur Study · Practice library</title>
 <meta name="description" content="Follow a melody in sargam, hear every bend and loop a phrase at your own speed. A community library of interactive singing studies.">
 <meta name="referrer" content="strict-origin-when-cross-origin"><meta property="og:title" content="Sur Study · Practice library"><meta property="og:description" content="A collection of interactive pitch studies for voice and harmonium."><meta property="og:image" content="https://0ddlab.github.io/sur-study/assets/share.jpg">
 <link rel="icon" href="assets/touch.png"><link rel="apple-touch-icon" href="assets/touch.png"><link rel="manifest" href="manifest.webmanifest"><style>@font-face{font-family:DM;src:url(assets/dm.woff2);font-weight:400 750;font-display:swap}@font-face{font-family:Fraunces;src:url(assets/fraunces.woff2);font-weight:400 650;font-display:swap}
@@ -129,7 +129,7 @@ $('share').onclick=()=>{const at=loop?loop[0]:t;modal(D?'Share study':'Share lib
  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('address').textContent);txt('copy','Copied')}catch{getSelection().selectAllChildren($('address'));txt('copy','Select & copy above')}};
  if($('send'))$('send').onclick=()=>navigator.share({title:D?.title||'Sur Study',url:$('address').textContent}).catch(()=>{});
 };
-$('info').onclick=()=>modal('About Sur Study',`<p>Learn a sung phrase by following its pitch in sargam. Open a study, play the guide and tap a phrase to loop it. For a first exercise, try <a href="?s=return-to-sa">Return to Sa</a>.</p><p>Sing along draws your live pitch in pink next to the gold melody. Use headphones. Mic access is optional, the signal stays in your tab, and leaving the tab turns it off. Lyrics lets you play or loop individual lines. My lyrics imports private text on this device only. Teri Soorat can load the Roman text from The Khusrau Circle with its lyrics or recording. The request contains no audio, mic data or position. Remove saved text under My lyrics.</p><p>The guide is made from pitch measurements in your browser. No recordings are hosted here. Tap Play recording for the linked performance on YouTube. My audio imports a private recording pack for offline listening. You can also pair a study or sound file for just this visit.</p><p>For offline practice, open a study online first. Its guide is cached when browser storage allows. Videos need internet. Saved bookmarks and progress stay in this browser.</p><p>On iPhone, open in Safari, tap Share, then Add to Home Screen. On Android, use the browser’s Install or Add to Home screen menu.</p><a href="https://github.com/0ddlab/sur-study/issues/new" rel="noopener" target="_blank">Report a correction or request removal ↗</a>`);
+$('info').onclick=()=>modal('About Sur Study',`<p>Learn a sung phrase by following its pitch in sargam. Open a study, play the guide and tap a phrase to loop it. For a first exercise, try <a href="?s=return-to-sa">Return to Sa</a>.</p><p>Sing along draws your live pitch in pink next to the gold melody. Use headphones. Mic access is optional, the signal stays in your tab, and leaving the tab turns it off. Lyrics lets you play or loop individual lines. My lyrics unlocks encrypted editions with your key file or imports a private sheet. Both stay in this browser. Teri Soorat can load the Roman text from The Khusrau Circle with its lyrics or recording. The request contains no audio, mic data or position. Remove saved text under My lyrics.</p><p>The guide is made from pitch measurements in your browser. No recordings are hosted here. Tap Play recording for the linked performance on YouTube. My audio imports a private recording pack for offline listening. You can also pair a study or sound file for just this visit.</p><p>For offline practice, open a study online first. Its guide is cached when browser storage allows. Videos need internet. Saved bookmarks and progress stay in this browser.</p><p>On iPhone, open in Safari, tap Share, then Add to Home Screen. On Android, use the browser’s Install or Add to Home screen menu.</p><a href="https://github.com/0ddlab/sur-study/issues/new" rel="noopener" target="_blank">Report a correction or request removal ↗</a>`);
 $('contribute').onclick=()=>{modal('Contribute a study',`<p>Send a Sur Study or Riyaaz export to the person who shared this library, or prepare a smaller file below. Every addition is reviewed before it appears.</p><p><strong>1 · Make a study-only copy</strong></p><p>Choose your exported HTML. This extracts pitch, title, artist and practice phrases on this device. Audio, artwork, scripts and full captions are excluded.</p><button id="choose" class="light">Choose study</button><input hidden type="file" id="submitFile" accept=".html,.htm"><p id="prep" role="status"></p><a id="download" hidden>Download study data</a><p><strong>2 · Send for review</strong></p><p>Send the file privately to the curator, or share a public link to the data via GitHub. Include your credit, the exact performance link and start time, Sa, measured detune and timed lyrics with any uncertain passages marked. Send text privately and say which portions are cleared for publication. Never post private details or recordings.</p><a href="https://github.com/0ddlab/sur-study/issues/new?template=study.md" target="_blank" rel="noopener noreferrer">Suggest a study on GitHub ↗</a>`);
  $('choose').onclick=()=>$('submitFile').click();$('submitFile').onchange=prepare};
 window.addEventListener('pageshow',e=>{if(e.persisted&&!slug){fav.clear();get('saved',[]).forEach(x=>fav.add(x));library()}});
@@ -489,17 +489,25 @@ function verifyLines(sheet,m){
   if(words.length)need(norm(words.map(x=>x[1]).join(' '))===norm(text));
  }
 }
-async function loadWords(){if(!D)return;bookLines=null;try{const s=await vault('lyrics:'+D.id);if(s){verifyLines(s,D);clockHash??=await binding(D.p);if(s.clock===clockHash)bookLines=s.lines}}catch{}await concertText.restore();lastLine=null;if(onLyrics)lyricIndex();paint()}
+let wordRequest=0;
+async function loadWords(){
+ if(!D)return;const ticket=++wordRequest,d=D;let lines=null;
+ try{const s=await vault('lyrics:'+d.id);if(s){verifyLines(s,d);clockHash??=await binding(d.p);if(s.clock===clockHash)lines=s.lines}}catch{}
+ if(!lines)lines=await readAlong.restore(d);
+ if(ticket!==wordRequest||D!==d)return;bookLines=lines;await concertText.restore();if(ticket!==wordRequest)return;
+ lastLine=null;lastToken=-2;if(onLyrics)lyricIndex();paint();if(ticket===1)readAlong.start();
+}
 async function lyricManager(){
- if(storageBusy)return;modal('My lyrics',`<p>Import a Sur Study lyrics file once for all matching songs. Removal clears imported and cached text. Words and translations stay in this browser. Shared links contain no private text.</p><button class="cta" id="chooseLyrics">Import lyrics JSON</button><input id="lyricFile" type="file" accept=".json,application/json" hidden><p id="lyricMsg" role="status"></p><button id="deleteLyrics" class="light" hidden>Remove my lyrics</button><button hidden id="confirmLyrics" class="light">Confirm removal</button><p>A matching study HTML can also supply captions for this visit through Pair file. Clearing site data removes saved lyrics.</p>`);
- const state=(k,msg)=>{if(!$('lyricMsg'))return;txt('lyricMsg',msg);$('lyricMsg').dataset.state=k};function busy(v){storageBusy=v;$('close').disabled=$('chooseLyrics').disabled=$('deleteLyrics').disabled=v}
- const saved=async()=>{try{return (await vault(null)).filter(k=>String(k).startsWith('lyrics:'))}catch{return []}};
+ if(storageBusy)return;modal('My lyrics',`${readAlong.controls}<p><strong>Other lyric sheets</strong><br>Import a JSON file for matching studies. Shared links never include your text or key.</p><button class="light" id="chooseLyrics">Import lyrics JSON</button><input id="lyricFile" type="file" accept=".json,application/json" hidden><p id="lyricMsg" role="status"></p><button id="deleteLyrics" class="light" hidden>Remove imported lyrics</button><button hidden id="confirmLyrics" class="light">Confirm removal</button><p>A matching study HTML can also supply captions for this visit through Pair file. Clearing site data removes saved lyrics and access.</p>`);
+ const state=(k,msg)=>{if(!$('lyricMsg'))return;txt('lyricMsg',msg);$('lyricMsg').dataset.state=k};function busy(v){storageBusy=v;$('close').disabled=$('chooseLyrics').disabled=$('deleteLyrics').disabled=$('confirmLyrics').disabled=$('unlockPrivate').disabled=$('lockPrivate').disabled=v}
+ readAlong.mount(busy);
+ const saved=async()=>{try{return (await vault(null)).filter(k=>k!==readAlong.slot&&String(k).startsWith('lyrics:'))}catch{return []}};
  $('chooseLyrics').onclick=()=>$('lyricFile').click();$('lyricFile').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;busy(true);show('confirmLyrics',false);try{
   if(f.size>6000000)throw Error();const v=JSON.parse(await f.text());if(v.format!=='sur-lyrics-1'||!Array.isArray(v.studies)||!v.studies.length||v.studies.length>catalog.length)throw Error();const used=new Set();
   for(const s of v.studies){const m=catalog.find(m=>m.id===s.id);verifyLines(s,m);if(used.has(s.id)||s.clock!==m.clock)throw Error();used.add(s.id)}
   await vault(store=>{for(const s of v.studies)store.put({id:s.id,lines:s.lines,clock:s.clock},'lyrics:'+s.id)});await loadWords();show('deleteLyrics',true);state('saved',used.size+' studies saved. Open Lyrics in a study to jump to a line.')
  }catch{state('error','Check the lyrics file, edition and available browser storage.')}finally{busy(false)}};
- $('deleteLyrics').onclick=()=>{show('deleteLyrics',false);show('confirmLyrics',true)};$('confirmLyrics').onclick=async()=>{busy(true);try{concertText.reset();const keys=await saved();await vault(s=>{for(const k of keys)s.delete(k)});bookLines=null;lastLine=null;if(D){concertText.status();if(onLyrics)lyricIndex();paint()}state('removed','Local lyrics removed.');show('confirmLyrics',false)}catch{state('error','Could not remove lyrics. Check browser storage.')}finally{busy(false)}};
+ $('deleteLyrics').onclick=()=>{show('deleteLyrics',false);show('confirmLyrics',true)};$('confirmLyrics').onclick=async()=>{busy(true);try{concertText.reset();const keys=await saved();await vault(s=>{for(const k of keys)s.delete(k)});await loadWords();state('removed','Imported lyrics removed.');show('confirmLyrics',false)}catch{state('error','Could not remove lyrics. Check browser storage.')}finally{busy(false)}};
  const keys=await saved();if(keys.length&&$('lyricMsg')&&!storageBusy&&!$('lyricMsg').dataset.state){show('deleteLyrics',true);state('present','Saved lyrics on this device.')}
 }
 $('myLyrics').onclick=$('importText').onclick=lyricManager;
@@ -527,7 +535,7 @@ const concertText=(()=>{
   show('lyricCredit',online);show('fetchWords',can);show('attachWords',needs);show('wordActions',needs||online);
   $('fetchWords').disabled=!!pending;
   txt('fetchWords',pending?'Loading verses…':failed?'Retry verses':'Show lyrics');
-  txt('wordState',can?(pending?'Matching lines…':failed?'Source unavailable. Use My lyrics.':'From The Khusrau Circle'):needs?(D.listening?'Pair file or import lyrics for words.':'Some lines need a lyrics file.'):'');
+  txt('wordState',can?(pending?'Matching lines…':failed?'Source unavailable. Use My lyrics.':'From The Khusrau Circle'):needs?(readAlong.supports(D.id)?(readAlong.unavailable()?'Reconnect to load private lyrics.':'Unlock lyrics and meanings →'):D.listening?'Pair file or import lyrics for words.':'Some lines need a lyrics file.'):'');
  }
  function refresh(){lastLine=null;lastToken=-2;status();if(onLyrics)lyricIndex();paint()}
  async function obtain(ticket){
@@ -746,6 +754,74 @@ async function decode(i){const p=bank.parts[i];let raw;
  }
  $('midiKeys').onclick=midi;
  return {init,source,tick,range,draw,silence,ready,share,currentKey};
+})();
+
+// The same encrypted bytes are cached for everyone. A local file enables read-along in this browser.
+const readAlong=(()=>{
+ const slot='lyrics:__read-along-v1',digest='2b241e36d0022234666a83f7a37d5d02bc1e0374ed6ae4e0a62ec3f6d984721f',ids=['taar-meri-berhi','kulli-yaar-di','rang'];
+ const supports=id=>ids.includes(id),notice='Choose Sur Study.surkey once for Taar Meri Berhi, Kulli Yaar Di and Rang. Anyone using this browser profile can then read the lyrics and meanings. Keep your file private.';
+ const markup=`<button class="cta" id="unlockPrivate" disabled>Unlock private lyrics</button><button class="light" id="lockPrivate" hidden>Lock private lyrics</button><input type="file" hidden id="unlockFile" accept=".surkey,application/octet-stream"><p id="unlockMsg" role="status">Checking this browser…</p>`;
+ const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('sur-study:access-v1'):null;
+ let failed=false,refresh=null;
+ const need=ok=>{if(!ok)throw Error('Read-along unavailable')};
+ async function payload(){
+  const url=new URL('assets/study-text.bin?v='+digest.slice(0,12),location.href);
+  const res=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',mode:'same-origin',signal:AbortSignal.timeout(12000)});
+  need(res.ok&&Number(res.headers.get('Content-Length'))<=1000000);
+  const b=new Uint8Array(await res.arrayBuffer());need(b.length>28&&b.length<=1000000);
+  need([...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(v=>v.toString(16).padStart(2,'0')).join('')===digest);return b;
+ }
+ async function open(key,b){
+  need(key&&!key.extractable&&key.algorithm.name==='AES-GCM'&&key.algorithm.length===256&&key.usages.join()==='decrypt');
+  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:new TextEncoder().encode('sur-study:read-along:v1'),tagLength:128},key,b.subarray(12));
+  const pack=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
+  need(pack.format==='sur-lyrics-1'&&Array.isArray(pack.studies)&&pack.studies.length===ids.length);
+  for(const id of ids){const s=pack.studies.find(v=>v.id===id),m=catalog.find(v=>v.id===id);need(s&&m&&s.clock===m.clock);verifyLines(s,m)}
+  return pack.studies;
+ }
+ async function restore(d){
+  if(!supports(d.id))return null;
+  try{
+   const key=await vault(slot);if(!key){failed=false;return null}
+   const s=(await open(key,await payload())).find(s=>s.id===d.id);
+   need(s.clock===await binding(d.p)&&s.lines.length===d.lines.length&&s.lines.every(([a,b],i)=>d.lines[i][0]===a&&d.lines[i][1]===b));
+   failed=false;return s.lines;
+  }catch{failed=true;return null}
+ }
+ function clearLabels(){
+  if(!D||!supports(D.id))return;
+  if(loop&&bookLines?.some(l=>l[0]===loop[0]&&l[1]===loop[1]&&l[2]===loop[2])){loop=[loop[0],loop[1],'Practice loop'];controls()}
+  $('findLine').value='';lyricRows.clear();displayed=null;
+ }
+ async function sync(lock){if(lock)clearLabels();if(D&&supports(D.id))await loadWords();if(dlg.open&&$('unlockMsg'))await refresh?.()}
+ if(channel)channel.onmessage=e=>{if(e.data==='lock'||e.data==='unlock')sync(e.data==='lock')};
+ function mount(busy){
+  const input=$('unlockFile'),unlock=$('unlockPrivate'),lock=$('lockPrivate'),msg=$('unlockMsg');
+  function state(saved,kind,text){unlock.hidden=saved;lock.hidden=!saved;msg.textContent=text;msg.dataset.state=kind}
+  refresh=async()=>{
+   try{const key=await vault(slot);state(!!key,key?'unlocked':'locked',key?(failed?'Access saved. Reconnect and reload to get the matching edition.':'Unlocked in this browser · Taar Meri Berhi, Kulli Yaar Di and Rang. Imported sheets take priority. Locking leaves those imports in place.'):notice)}
+   catch{state(false,'error','Allow local site storage to remember your key.')}
+   unlock.disabled=lock.disabled=storageBusy;
+  };
+  unlock.onclick=()=>input.click();input.onchange=async()=>{
+   const f=input.files[0];input.value='';if(!f||storageBusy)return;busy(true);let wrote=false,why='Choose the original Sur Study.surkey file.';
+   try{
+    need(f.size===32);const raw=new Uint8Array(await f.arrayBuffer());let key;
+    try{key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt'])}finally{raw.fill(0)}
+    msg.textContent='Checking the encrypted edition…';why='Reconnect and try again. The encrypted edition could not be loaded.';const b=await payload();
+    why='This key does not match the study edition. Choose the original Sur Study.surkey.';await open(key,b);
+    why='Allow browser storage to save access.';await vault(s=>s.put(key,slot));wrote=true;await open(await vault(slot),b);
+    failed=false;await sync(false);channel?.postMessage('unlock');
+   }catch{if(wrote){try{await vault(s=>s.delete(slot));await sync(true)}catch{why='Could not check access. Clear site storage on a shared device.'}}state(false,'error',why)}finally{busy(false)}
+  };
+  lock.onclick=async()=>{if(storageBusy)return;busy(true);try{await vault(s=>s.delete(slot));need(!await vault(slot));failed=false;channel?.postMessage('lock');await sync(true)}catch{state(true,'error','Could not confirm locking. Clear site storage on a shared device.')}finally{busy(false)}};
+  refresh();
+ }
+ function start(){
+  if(!D||!supports(D.id)||params.get('read')!=='1')return;
+  onLyrics=true;items();if(!bookLines&&!privateLines&&!dlg.open)lyricManager();
+ }
+ return {slot,supports,controls:markup,mount,restore,start,unavailable:()=>failed};
 })();
 
 const axisWidth=75,western=k=>noteNames[(k+120)%12]+(Math.floor(k/12)-1);
